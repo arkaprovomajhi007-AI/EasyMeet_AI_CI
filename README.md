@@ -14,7 +14,7 @@ The workflow checks out the selected private pull-request merge ref and runs fro
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-11-30 — Validate PR #37 direct calendar smoke-test response parsing 96de99b0efc791f82688ec37c5ca725da18ea8f2`
+**CI trigger marker:** `2026-11-30 — Validate PR #37 calendar smoke response parser commit 96de99b0efc791f82688ec37c5ca725da18ea8f2 (merge e4075ae8572cb25e376c7b0e9dd72e4c7d97e71a)`
 
 ## Security boundaries
 
