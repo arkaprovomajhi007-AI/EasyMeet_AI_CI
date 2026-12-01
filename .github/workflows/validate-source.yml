@@ -42,14 +42,14 @@ jobs:
         run: |
           case "${{ matrix.target }}" in
             phase1)
-              echo "ref=refs/heads/feature/ui-redesign-v3-integration" >> "$GITHUB_OUTPUT"
-              echo "label=V3 UI integration branch based on Phase 1" >> "$GITHUB_OUTPUT"
+              echo "ref=refs/heads/phase-1/core-mvp" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 1 integrated branch after PR #36 security merge" >> "$GITHUB_OUTPUT"
               ;;
             phase3)
               # PR #38 has been merged. Phase 3 is now part of the Phase 1
               # integrated branch; do not depend on the closed PR merge ref.
-              echo "ref=refs/heads/feature/ui-redesign-v3-integration" >> "$GITHUB_OUTPUT"
-              echo "label=V3 UI integration branch; provider lifecycle regression suite" >> "$GITHUB_OUTPUT"
+              echo "ref=refs/heads/phase-1/core-mvp" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 3 integrated into phase-1/core-mvp after PR #38 merge" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "::error::Unsupported target"
