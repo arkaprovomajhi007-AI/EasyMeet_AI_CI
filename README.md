@@ -14,7 +14,7 @@ The workflow checks out the current `phase-1/core-mvp` integration branch for Ph
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Validate PR #37 complete Phase 1 security port: verified email, OAuth state cleanup, Docker hardening, Gemini deadlines and Google disconnect binding commit 5d0049d13e9c49e14b8e4102146cd6e70c98f83b`
+**CI trigger marker:** `2026-12-01 — Validate PR #37 Webex OAuth, user-level meeting lifecycle, external Calendar pairing, pagination, timezone and Firestore-emulator coverage`
 
 ## Security boundaries
 
