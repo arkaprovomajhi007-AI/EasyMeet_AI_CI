@@ -14,7 +14,7 @@ The workflow checks out the current `phase-1/core-mvp` branch head for both suit
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private `phase-1/core-mvp` branch is revalidated by both suites without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Revalidate refreshed PR #38 merge ref 4adc90c including Google Calendar + Zoom workspace route and Firestore emulator tests`
+**CI trigger marker:** `2026-12-01 — Revalidate CI after staging workflow reuses existing CORS-allowlisted Firebase channel`
 
 ## Security boundaries
 
@@ -49,4 +49,4 @@ Before running it, configure these in this CI repository:
 
 These are Firebase Web App configuration values used by the browser build, not server credentials. The workflow checks that the required entries exist without printing their values. `SOURCE_REPO_READ_TOKEN` must remain configured with read-only access to the private application repository.
 
-The workflow maps the `staging` target to Hosting site `easymeetai-80440-staging` and deploys channel `phase1-v3-preview`, expiring after seven days. It points the frontend to the existing `easymeet-api-preview.onrender.com` API; update that API service to `phase-1/core-mvp` and confirm its health before running the frontend deployment. The workflow is intentionally separate from source validation. It runs only after an explicit manual dispatch or a maintainer-created `.staging-deploy-trigger` marker commit.
+The workflow maps the `staging` target to Hosting site `easymeetai-80440-staging` and refreshes the existing `phase3-outlook-test` channel (seven-day expiry). Reusing the existing channel preserves its current preview origin, which is already on the API's exact CORS allowlist. It points the frontend to the existing `easymeet-api-preview.onrender.com` API; update that API service to `phase-1/core-mvp` and confirm its health before running the frontend deployment. The workflow is intentionally separate from source validation. It runs only after an explicit manual dispatch or a maintainer-created `.staging-deploy-trigger` marker commit.
