@@ -42,8 +42,8 @@ jobs:
         run: |
           case "${{ matrix.target }}" in
             phase1)
-              echo "ref=refs/pull/36/merge" >> "$GITHUB_OUTPUT"
-              echo "label=Phase 1 security remediation PR #36" >> "$GITHUB_OUTPUT"
+              echo "ref=refs/heads/phase-1/core-mvp" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 1 integrated branch after PR #36 security merge" >> "$GITHUB_OUTPUT"
               ;;
             phase3)
               echo "ref=refs/pull/37/merge" >> "$GITHUB_OUTPUT"

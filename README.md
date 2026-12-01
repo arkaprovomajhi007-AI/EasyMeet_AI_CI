@@ -8,13 +8,13 @@ This public repository contains **CI workflows only** for the private applicatio
 2. For a manual run, open **Actions → EasyMeet source validation → Run workflow**.
 3. Select `phase1`, `phase3` or `both`. The default is `both`.
 
-The workflow checks out the selected private pull-request merge ref and runs frontend type-check/build, reproducible server dependency installation with `npm ci`, server unit and Firestore emulator tests, server type-check/build and a Docker image build for the selected source branch. A one-shot lockfile-generation job is available through the `[generate-server-lock]` push marker.
+The workflow checks out the current `phase-1/core-mvp` integration branch for Phase 1 and the PR #37 merge ref for Phase 3. It runs frontend type-check/build, reproducible server dependency installation with `npm ci`, server unit and Firestore emulator tests, server type-check/build and a Docker image build. A one-shot lockfile-generation job is available through the `[generate-server-lock]` push marker.
 
 ## Automatic run convention
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Revalidate PR #37 Zoom transcript tests with corrected request count and audit query commit 197e05215e2509c44cdd32e0c4a9583f7d46819c`
+**CI trigger marker:** `2026-12-01 — Validate merged Phase 1 branch after PR #36 merge 419c8b3602a2cdb4fd08a654f854ed282ac2f0f3 and current Phase 3 PR #37 merge ref`
 
 ## Security boundaries
 
