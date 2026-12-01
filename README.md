@@ -8,11 +8,11 @@ This public repository contains **CI workflows only** for the private applicatio
 2. For a manual run, open **Actions → EasyMeet source validation → Run workflow**.
 3. Select `phase1`, `phase3` or `both`. The default is `both`.
 
-The workflow checks out the current `phase-1/core-mvp` integration branch for Phase 1 and the PR #37 merge ref for Phase 3. It runs frontend type-check/build, reproducible server dependency installation with `npm ci`, server unit and Firestore emulator tests, server type-check/build and a Docker image build. A one-shot lockfile-generation job is available through the `[generate-server-lock]` push marker.
+The workflow checks out the current `phase-1/core-mvp` branch head for Phase 1 and the `phase-3/microsoft-personal-outlook-calendar-test` branch head for Phase 3. It does not build GitHub's synthetic pull-request merge ref. It runs frontend type-check/build, reproducible server dependency installation with `npm ci`, server unit and Firestore emulator tests, server type-check/build and a Docker image build. A one-shot lockfile-generation job is available through the `[generate-server-lock]` push marker.
 
 ## Automatic run convention
 
-A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
+A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private Phase 1 and Phase 3 branch heads are revalidated without adding application code to this public repository.
 
 **CI trigger marker:** `2026-12-01 — Validate updated PR #37 head 3b96a7b after Webex HTTP 429/503 test and Phase 3 integration log update`
 
@@ -27,4 +27,4 @@ A successful CI run validates the PR merge ref checked out by that run only. It 
 
 ## Phase 3 validation checkpoint
 
-The push-triggered `validate-source.yml` workflow validates the latest Phase 1 branch and the current Phase 3 PR #37 merge ref. Phase 3 closeout includes automated provider simulations and API-contract checks; organisation-only provider acceptance remains a separately documented account-access gate.
+The push-triggered `validate-source.yml` workflow validates the latest Phase 1 branch head and Phase 3 PR #37 source branch head. It does not validate a synthetic PR merge ref; ancestry and mergeability must be checked separately before merging. Phase 3 closeout includes automated provider simulations and API-contract checks; organisation-only provider acceptance remains a separately documented account-access gate.
