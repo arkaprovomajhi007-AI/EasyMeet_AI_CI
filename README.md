@@ -14,7 +14,7 @@ The workflow checks out the current `phase-1/core-mvp` branch head for Phase 1 a
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private Phase 1 and Phase 3 branch heads are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Validate updated PR #37 head 3b96a7b after Webex HTTP 429/503 test and Phase 3 integration log update`
+**CI trigger marker:** `2026-12-01 — Validate consolidated Phase 3 PR #38 merge ref c3c6d19`
 
 ## Security boundaries
 
