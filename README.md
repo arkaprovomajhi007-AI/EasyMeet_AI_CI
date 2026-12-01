@@ -28,3 +28,25 @@ A successful CI run validates the exact PR merge ref checked out by that run onl
 ## Phase 3 validation checkpoint
 
 The push-triggered `validate-source.yml` workflow validates the latest Phase 1 branch head and the synthetic merge ref for consolidated Phase 3 PR #38. The PR mergeability and final source diff still require review before merging. Phase 3 closeout includes automated provider simulations and API-contract checks; organisation-only provider acceptance remains a separately documented account-access gate.
+
+
+## Firebase staging preview deployment
+
+The separate workflow `EasyMeet Firebase staging preview deploy` publishes only a seven-day Firebase Hosting preview channel from the merged private source branch `phase-1/core-mvp`. It never deploys to the live Hosting channel and does not modify Firestore rules, indexes, OAuth configuration, or production resources.
+
+Before running it, configure these in this CI repository:
+
+**Repository secret**
+- `FIREBASE_SERVICE_ACCOUNT`: JSON key for a dedicated deploy service account on project `easymeetai-80440`. Grant only the roles required for Firebase Hosting preview deployment and preview-domain authorisation (Firebase Hosting Admin and Firebase Authentication Admin; API Keys Viewer if required by the Firebase CLI). Never commit the key.
+
+**Repository variables**
+- `VITE_FIREBASE_API_KEY`
+- `VITE_FIREBASE_AUTH_DOMAIN`
+- `VITE_FIREBASE_PROJECT_ID` (must equal `easymeetai-80440`)
+- `VITE_FIREBASE_APP_ID`
+- `VITE_FIREBASE_MESSAGING_SENDER_ID`
+- `VITE_FIREBASE_STORAGE_BUCKET` (optional)
+
+These are Firebase Web App configuration values used by the browser build, not server credentials. The workflow checks that the required entries exist without printing their values. `SOURCE_REPO_READ_TOKEN` must remain configured with read-only access to the private application repository.
+
+The workflow maps the `staging` target to Hosting site `easymeetai-80440-staging` and deploys channel `phase1-v3-preview`, expiring after seven days. It points the frontend to the existing `easymeet-api-preview.onrender.com` API; update that API service to `phase-1/core-mvp` and confirm its health before running the frontend deployment. The workflow is intentionally separate from source validation. It runs only after an explicit manual dispatch or a maintainer-created `.staging-deploy-trigger` marker commit.
