@@ -46,8 +46,8 @@ jobs:
               echo "label=Phase 1 integrated branch after PR #36 security merge" >> "$GITHUB_OUTPUT"
               ;;
             phase3)
-              echo "ref=refs/pull/37/merge" >> "$GITHUB_OUTPUT"
-              echo "label=Phase 3 Microsoft personal Outlook compatibility PR #37" >> "$GITHUB_OUTPUT"
+              echo "ref=refs/heads/phase-3/microsoft-personal-outlook-calendar-test" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 3 current source branch for PR #37 (includes stacked Phase 3 providers)" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "::error::Unsupported target"
