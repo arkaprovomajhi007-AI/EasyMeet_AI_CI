@@ -14,7 +14,7 @@ The workflow checks out the selected private pull-request merge ref and runs fro
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Validate PR #37 Microsoft core/artifact consent split commit 65973c7d7a426fba460367fa3ff2a7cfa26d9bd3`
+**CI trigger marker:** `2026-12-01 — Revalidate PR #37 Microsoft consent split and exact-optional OAuth state mapping commit 851898872d246d0b1497de2aa12b6786a3b07abb`
 
 ## Security boundaries
 
