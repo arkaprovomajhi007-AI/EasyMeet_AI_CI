@@ -93,7 +93,7 @@ jobs:
         run: |
           set -euo pipefail
           log_file="$RUNNER_TEMP/firebase-staging-deploy.log"
-          firebase hosting:channel:deploy phase1-v3-preview --only staging --expires 7d --project easymeetai-80440 --non-interactive 2>&1 | tee "$log_file"
+          firebase hosting:channel:deploy phase3-outlook-test --only staging --expires 7d --project easymeetai-80440 --non-interactive 2>&1 | tee "$log_file"
           preview_url="$(grep -Eo 'https://[^[:space:]]+\.web\.app' "$log_file" | tail -n 1 || true)"
           {
             echo "## Firebase staging preview"
