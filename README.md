@@ -14,7 +14,7 @@ The workflow checks out the current `phase-1/core-mvp` integration branch for Ph
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, the project execution process updates the **CI trigger marker** below in this README. That creates the CI-repository push event, so the latest private PR merge refs are revalidated without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-01 — Validate merged Phase 1 branch after PR #36 merge 419c8b3602a2cdb4fd08a654f854ed282ac2f0f3 and current Phase 3 PR #37 merge ref`
+**CI trigger marker:** `2026-12-01 — Validate PR #37 merged Phase 1 safeguards, attendance confirmation boundary and Firebase hosting headers commit 13967a2455bfd2bc051c80654076bf2f60a3d1fd`
 
 ## Security boundaries
 
