@@ -24,3 +24,7 @@ A push to `main` in this CI repository that changes either this README or `.gith
 - Deployments, production operations and live provider acceptance remain separate release gates.
 
 A successful CI run validates the PR merge ref checked out by that run only. It is not production acceptance or approval to merge/deploy.
+
+## Phase 3 validation checkpoint
+
+The push-triggered `validate-source.yml` workflow validates the latest Phase 1 branch and the current Phase 3 PR #37 merge ref. Phase 3 closeout includes automated provider simulations and API-contract checks; organisation-only provider acceptance remains a separately documented account-access gate.
