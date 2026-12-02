@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "Which private source PR should be validated"
+        description: "Which source validation suites should run"
         required: true
         default: both
         type: choice
@@ -12,6 +12,14 @@ on:
           - phase1
           - phase3
           - both
+      source_ref:
+        description: "EasyMeet source branch to validate"
+        required: true
+        default: feature/ui-redesign-v3-integration
+        type: choice
+        options:
+          - feature/ui-redesign-v3-integration
+          - fix/gemini-location-diagnostics
   push:
     branches:
       - main
@@ -40,16 +48,14 @@ jobs:
         id: source
         shell: bash
         run: |
+          source_ref="${{ inputs.source_ref || 'feature/ui-redesign-v3-integration' }}"
+          echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
           case "${{ matrix.target }}" in
             phase1)
-              echo "ref=refs/heads/feature/ui-redesign-v3-integration" >> "$GITHUB_OUTPUT"
-              echo "label=V3 UI integration branch based on Phase 1" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 1 validation for ${source_ref}" >> "$GITHUB_OUTPUT"
               ;;
             phase3)
-              # PR #38 has been merged. Phase 3 is now part of the Phase 1
-              # integrated branch; do not depend on the closed PR merge ref.
-              echo "ref=refs/heads/feature/ui-redesign-v3-integration" >> "$GITHUB_OUTPUT"
-              echo "label=V3 UI integration branch; provider lifecycle regression suite" >> "$GITHUB_OUTPUT"
+              echo "label=Phase 3/provider lifecycle validation for ${source_ref}" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "::error::Unsupported target"
