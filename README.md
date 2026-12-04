@@ -14,7 +14,7 @@ The source ref for each target is set in `.github/workflows/validate-source.yml`
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both Phase 1 and Phase 3 validations. After making a source-only implementation update in the private repository, update the **CI trigger marker** below. The push event revalidates the source branch configured in `validate-source.yml` without adding application code to this public repository.
 
-**CI trigger marker:** `2026-12-04 — Exact-head validation for V2 frontend action routing fix at a19d6cc9`
+**CI trigger marker:** `2026-12-04 — Exact-head validation for V2 draft-discard frontend routing and saved-draft boundary at cfe6d32f`
 
 ## Security boundaries
 
