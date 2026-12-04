@@ -15,9 +15,10 @@ on:
       source_ref:
         description: "EasyMeet source branch to validate"
         required: true
-        default: feature/ui-redesign-v3-integration
+        default: feature/conversation-intelligence-hardening
         type: choice
         options:
+          - feature/conversation-intelligence-hardening
           - feature/ui-redesign-v3-integration
           - fix/gemini-location-diagnostics
   push:
@@ -48,7 +49,7 @@ jobs:
         id: source
         shell: bash
         run: |
-          source_ref="${{ inputs.source_ref || 'feature/ui-redesign-v3-integration' }}"
+          source_ref="${{ inputs.source_ref || 'feature/conversation-intelligence-hardening' }}"
           echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
           case "${{ matrix.target }}" in
             phase1)
