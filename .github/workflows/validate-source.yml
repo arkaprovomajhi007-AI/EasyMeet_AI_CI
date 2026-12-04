@@ -4,24 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "Which source validation suites should run"
+        description: "Which consolidated source line should be validated"
         required: true
         default: both
         type: choice
         options:
-          - phase1
           - phase3
+          - phase4
           - both
-      source_ref:
-        description: "EasyMeet source branch to validate"
-        required: true
-        default: feature/conversation-turn-integration
-        type: choice
-        options:
-          - feature/conversation-turn-integration
-          - feature/conversation-intelligence-hardening
-          - feature/ui-redesign-v3-integration
-          - fix/gemini-location-diagnostics
   push:
     branches:
       - main
@@ -40,30 +30,32 @@ jobs:
   validate:
     name: Validate ${{ matrix.target }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || fromJSON('["phase1","phase3"]') }}
+        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || fromJSON('["phase3","phase4"]') }}
     steps:
-      - name: Resolve source PR ref
+      - name: Resolve consolidated source branch
         id: source
         shell: bash
         run: |
-          source_ref="${{ inputs.source_ref || 'feature/conversation-turn-integration' }}"
-          echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
           case "${{ matrix.target }}" in
-            phase1)
-              echo "label=Phase 1 validation for ${source_ref}" >> "$GITHUB_OUTPUT"
-              ;;
             phase3)
-              echo "label=Phase 3/provider lifecycle validation for ${source_ref}" >> "$GITHUB_OUTPUT"
+              source_ref="phase-3/final-consolidated"
+              echo "label=Phase 3 consolidated release candidate" >> "$GITHUB_OUTPUT"
+              ;;
+            phase4)
+              source_ref="phase-4/ai-meeting-intelligence"
+              echo "label=Phase 4 parked AI meeting intelligence line" >> "$GITHUB_OUTPUT"
               ;;
             *)
-              echo "::error::Unsupported target"
+              echo "::error::Unsupported validation target"
               exit 1
               ;;
           esac
+          echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
+          echo "source_ref=${source_ref}" >> "$GITHUB_OUTPUT"
 
       - name: Checkout private source (read-only token)
         uses: actions/checkout@v4
@@ -74,13 +66,15 @@ jobs:
           path: source
           persist-credentials: false
 
-      - name: Verify source ref
+      - name: Verify consolidated source ref
         working-directory: source
         run: |
-          echo "Validating ${{ steps.source.outputs.label }}"
+          echo "Validating ${{ steps.source.outputs.label }} from ${{ steps.source.outputs.source_ref }}"
           git log -1 --oneline
           test -f package.json
           test -f bun.lock || test -f bun.lockb
+          test -f server/package-lock.json
+          test -f firebase.emulator.json
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -93,7 +87,7 @@ jobs:
         working-directory: source
         run: bun run lint
 
-      - name: Frontend build
+      - name: Frontend production build
         working-directory: source
         run: bun run build
 
@@ -108,7 +102,7 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: source/server/package.json
+          cache-dependency-path: source/server/package-lock.json
 
       - name: Install server dependencies
         working-directory: source/server
@@ -117,7 +111,7 @@ jobs:
       - name: Install Firebase CLI
         run: npm install --global firebase-tools
 
-      - name: Server unit and Firestore rules tests
+      - name: Server unit and Firestore emulator tests
         working-directory: source/server
         run: firebase emulators:exec --only firestore --project demo-easymeet-firestore-rules --config ../firebase.emulator.json "npm test"
 
@@ -125,7 +119,7 @@ jobs:
         working-directory: source/server
         run: npm run typecheck
 
-      - name: Server build
+      - name: Server production build
         working-directory: source/server
         run: npm run build
 
