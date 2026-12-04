@@ -15,9 +15,10 @@ on:
       source_ref:
         description: "EasyMeet source branch to validate"
         required: true
-        default: feature/conversation-intelligence-hardening
+        default: feature/conversation-turn-integration
         type: choice
         options:
+          - feature/conversation-turn-integration
           - feature/conversation-intelligence-hardening
           - feature/ui-redesign-v3-integration
           - fix/gemini-location-diagnostics
@@ -49,7 +50,7 @@ jobs:
         id: source
         shell: bash
         run: |
-          source_ref="${{ inputs.source_ref || 'feature/conversation-intelligence-hardening' }}"
+          source_ref="${{ inputs.source_ref || 'feature/conversation-turn-integration' }}"
           echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
           case "${{ matrix.target }}" in
             phase1)
