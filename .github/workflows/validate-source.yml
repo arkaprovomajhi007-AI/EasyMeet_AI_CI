@@ -89,7 +89,7 @@ jobs:
 
       - name: Frontend conversation draft-sync regression tests
         working-directory: source
-        run: bun test src/services/conversationDraftSync.test.mjs
+        run: bun test src/services/conversation*.test.mjs
 
       - name: Frontend production build
         working-directory: source
