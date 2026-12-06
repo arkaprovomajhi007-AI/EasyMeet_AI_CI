@@ -133,11 +133,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Checkout private Phase 1 source (read-only token)
+      - name: Checkout canonical Phase 3 source for lockfile generation (read-only token)
         uses: actions/checkout@v4
         with:
           repository: arkaprovomajhi007-AI/EasyMeet_AI
-          ref: refs/pull/36/merge
+          ref: refs/heads/phase-3/final-consolidated
           token: ${{ secrets.SOURCE_REPO_READ_TOKEN }}
           path: source
           persist-credentials: false
