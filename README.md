@@ -24,7 +24,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]` in the commit message to validate only Phase 3. An optional `[source-ref=branch-name]` marker selects a review branch for the Phase 3 checkout. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-07 — [phase3-only] [source-ref=feature/conversation-trace-inspector] Revalidate private Conversation Trace after adding explicit opt-in capture controls.`
+**CI trigger marker:** `2026-12-07 — [phase3-only] [source-ref=fix/conversation-response-ux] Validate concise replies, agenda generation and directory attendee synchronization.`
 
 ## Security boundaries
 
