@@ -6,7 +6,7 @@ This public repository contains **CI workflows only** for the private applicatio
 
 1. Keep the fine-grained, read-only source token in repository secret `SOURCE_REPO_READ_TOKEN`. Scope it only to the private `EasyMeet_AI` repository with Contents: Read-only permission.
 2. For a manual run, open **Actions → EasyMeet source validation → Run workflow**.
-3. Select `phase3`, `phase4` or `both`. The default is `both`.
+3. Select `phase3`, `phase4` or `both`. The default is `both`. An optional `source_ref` input validates a review branch instead of the pinned consolidated branch.
 
 The workflow pins the source refs:
 - `phase3` → `phase-3/final-consolidated`
@@ -22,9 +22,9 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 ## Automatic run convention
 
-A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both consolidated branch validations. After making a source-only implementation update in the private repository, update the **CI trigger marker** below. The push event revalidates the pinned Phase 3 and Phase 4 branches without adding application source or secrets to this public repository.
+A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]` in the commit message to validate only Phase 3. An optional `[source-ref=branch-name]` marker selects a review branch for the Phase 3 checkout. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-07 — Validate Phase 3 source f539314e63c2f8ea6b901163cd0bfee9577f3a5, including exact turn retries and recovery of already-claimed provider actions after confirmation expiry.`
+**CI trigger marker:** `2026-12-07 — [phase3-only] [source-ref=fix/phase-3-conversation-nlp-semantics] Validate the proposed Phase 3 conversational NLP fix in EasyMeet.AI PR #54 at b17abc7447cece6d8d7dcfb53e9ce8b4ab65e4c9.`
 
 ## Security boundaries
 

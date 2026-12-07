@@ -12,6 +12,11 @@ on:
           - phase3
           - phase4
           - both
+      source_ref:
+        description: "Optional source branch or ref to validate instead of the pinned line"
+        required: false
+        default: ""
+        type: string
   push:
     branches:
       - main
@@ -34,11 +39,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || fromJSON('["phase3","phase4"]') }}
+        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[phase3-only]') && fromJSON('["phase3"]')) || fromJSON('["phase3","phase4"]') }}
     steps:
       - name: Resolve consolidated source branch
         id: source
         shell: bash
+        env:
+          SOURCE_REF_OVERRIDE: ${{ inputs.source_ref }}
+          CI_TRIGGER_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           case "${{ matrix.target }}" in
             phase3)
@@ -54,6 +62,17 @@ jobs:
               exit 1
               ;;
           esac
+          requested_source_ref="${SOURCE_REF_OVERRIDE:-}"
+          if [[ -z "$requested_source_ref" && "$GITHUB_EVENT_NAME" == "push" ]]; then
+            requested_source_ref="$(sed -n 's/.*[[]source-ref=\([^]]*\)[]].*/\1/p' <<< "$CI_TRIGGER_MESSAGE")"
+          fi
+          if [[ -n "$requested_source_ref" ]]; then
+            if ! git check-ref-format --branch "$requested_source_ref" >/dev/null 2>&1; then
+              echo "::error::Invalid source ref override"
+              exit 1
+            fi
+            source_ref="$requested_source_ref"
+          fi
           echo "ref=refs/heads/${source_ref}" >> "$GITHUB_OUTPUT"
           echo "source_ref=${source_ref}" >> "$GITHUB_OUTPUT"
 
