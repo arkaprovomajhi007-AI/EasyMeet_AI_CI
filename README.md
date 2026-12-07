@@ -24,7 +24,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts both consolidated branch validations. After making a source-only implementation update in the private repository, update the **CI trigger marker** below. The push event revalidates the pinned Phase 3 and Phase 4 branches without adding application source or secrets to this public repository.
 
-**CI trigger marker:** `2026-12-06 — Validate Phase 3 source ced04d1b534e35b9da6ffe99bf4278e3e8857026, including timezone-qualified reschedule extraction, explicit inability/refusal vetoes, legacy-only client negation shortcuts, draft-field race protection and Claude-reviewed temporal/span safeguards.`
+**CI trigger marker:** `2026-12-07 — Validate Phase 3 source 46abccd7639b02fe71854b7116b947c5e36be7d6, including pending-answer residual guards, safe date/time clarification routing, negation-aware temporal spans, whole-token and grapheme evidence checks, server-owned Firebase AI Logic inference selection, local draft edit race protection, broader how-to/refusal detection and explicit multi-intent clarification.`
 
 ## Security boundaries
 
@@ -32,4 +32,3 @@ A push to `main` in this CI repository that changes either this README or `.gith
 - The private source token is used only for checkout and is not persisted in the checkout configuration.
 - Do not add private application files, provider credentials, Firebase secrets, OAuth secrets or production data to this public repository.
 - Deployments, production operations and live provider acceptance remain separate release gates.
-
