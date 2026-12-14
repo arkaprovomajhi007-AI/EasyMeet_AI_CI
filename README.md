@@ -24,7 +24,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]` in the commit message to validate only Phase 3. An optional `[source-ref=branch-name]` marker selects a review branch for the Phase 3 checkout. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-11 — Phase 4 attendance consent/retention hardening, Zoom optional scopes and updated P4.6 gates recorded; revalidate Phase 3 and latest Phase 4 consolidated source heads.`
+**CI trigger marker:** `2026-12-14 — Revalidate Phase 3 and Phase 4 consolidated heads; Phase 4 source head 61b1d23618c060c129b9662647fc76d8531f437a includes the read-only shared MoM reader redesign, transactional recipient source/revision revalidation, and private no-store headers across the versioned API.`
 
 ## Security boundaries
 
