@@ -24,7 +24,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]` in the commit message to validate only Phase 3. An optional `[source-ref=branch-name]` marker selects a review branch for the Phase 3 checkout. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-15 — Validate EasyMeet.AI Phase 5 review branch c975382e74076441f206580b7c74dcb2bc290b99 [phase3-only] [source-ref=phase-5/workflow-automation].`
+**CI trigger marker:** `2026-12-15 — Revalidate EasyMeet.AI Phase 5 review branch dfd7286c45f1d0fee2b363bcde35ad9658cd37b4 after emulator import, action-review output and capability-policy test fixes [phase3-only] [source-ref=phase-5/workflow-automation].`
 
 ## Security boundaries
 
