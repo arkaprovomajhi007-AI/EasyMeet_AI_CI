@@ -11,6 +11,7 @@ on:
         options:
           - phase3
           - phase4
+          - phase5
           - both
       source_ref:
         description: "Optional source branch or ref to validate instead of the pinned line"
@@ -39,7 +40,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[phase3-only]') && fromJSON('["phase3"]')) || fromJSON('["phase3","phase4"]') }}
+        target: ${{ github.event_name == 'workflow_dispatch' && inputs.target != 'both' && fromJSON(format('["{0}"]', inputs.target)) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[phase5-only]') && fromJSON('["phase5"]')) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[phase3-only]') && fromJSON('["phase3"]')) || fromJSON('["phase3","phase4"]') }}
     steps:
       - name: Resolve consolidated source branch
         id: source
@@ -56,6 +57,10 @@ jobs:
             phase4)
               source_ref="phase-4/ai-meeting-intelligence"
               echo "label=Phase 4 parked AI meeting intelligence line" >> "$GITHUB_OUTPUT"
+              ;;
+            phase5)
+              source_ref="phase-5/workflow-automation"
+              echo "label=Phase 5 workflow automation candidate" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "::error::Unsupported validation target"
@@ -107,13 +112,17 @@ jobs:
         run: bun run lint
 
       - name: Frontend conversation draft-sync regression tests
-        if: matrix.target == 'phase3'
+        if: matrix.target == 'phase3' || matrix.target == 'phase5'
         working-directory: source
         run: bun test src/services/conversation*.test.mjs
 
       - name: Frontend production build
         working-directory: source
         run: bun run build
+
+      - name: Synthetic-only staging build
+        working-directory: source
+        run: bun run build:staging
 
       - name: Set up Java for Firestore emulator
         uses: actions/setup-java@v4
