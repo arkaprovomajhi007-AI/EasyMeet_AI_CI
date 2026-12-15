@@ -6,11 +6,12 @@ This public repository contains **CI workflows only** for the private applicatio
 
 1. Keep the fine-grained, read-only source token in repository secret `SOURCE_REPO_READ_TOKEN`. Scope it only to the private `EasyMeet_AI` repository with Contents: Read-only permission.
 2. For a manual run, open **Actions → EasyMeet source validation → Run workflow**.
-3. Select `phase3`, `phase4` or `both`. The default is `both`. An optional `source_ref` input validates a review branch instead of the pinned consolidated branch.
+3. Select `phase3`, `phase4`, `phase5` or `both`. The default is `both`. An optional `source_ref` input validates a review branch instead of the pinned consolidated branch.
 
 The workflow pins the source refs:
 - `phase3` → `phase-3/final-consolidated`
 - `phase4` → `phase-4/ai-meeting-intelligence`
+- `phase5` → `phase-5/workflow-automation`
 
 Each target runs frontend type-check/build, server unit and Firestore Emulator tests, server type-check/build, and a server Docker image build. A one-shot lockfile-generation job remains available through the `[generate-server-lock]` push marker.
 
@@ -22,9 +23,9 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 ## Automatic run convention
 
-A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]` in the commit message to validate only Phase 3. An optional `[source-ref=branch-name]` marker selects a review branch for the Phase 3 checkout. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
+A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-15 — Revalidate final EasyMeet.AI Phase 5 PR head 4018d5b0e40d4f5991cfe6613d1416a7355194ff after recording the green full-source validation and release boundaries [phase3-only] [source-ref=phase-5/workflow-automation].`
+**CI trigger marker:** `2026-12-15 — Validate Phase 5 static action-task routing and staging build configuration (source head 2283590510a78f6213727af30ace7a0009e26212) [phase5-only] [source-ref=phase-5/workflow-automation].`
 
 ## Security boundaries
 
