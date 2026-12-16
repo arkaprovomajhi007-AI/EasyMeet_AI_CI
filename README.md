@@ -19,6 +19,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 - **Phase 3** is the release candidate containing the V3 workspace, persistent alert/action dismissal, provider integration code and simulations, and Conversational Intelligence V2. The only provider acceptance checks intentionally deferred are organisation-account validation for Microsoft Teams, Zoom and Webex, pending suitable organisation access.
 - **Phase 4** is a separate evidence-linked meeting-intelligence line based on the consolidated Phase 3 branch. It must not be merged into Phase 3 as part of the Phase 3 closeout.
+- **Phase 5** validates provider-native Zoom/Webex meeting and transcript lifecycles, automatic transcript-to-MoM processing, combined organiser-controlled reader grants, and single-active-browser sign-in.
 - Organisation-account acceptance, staging/browser acceptance and production deployment remain distinct from automated CI. A green CI run validates only the exact checked-out branch head.
 
 ## Automatic run convention
