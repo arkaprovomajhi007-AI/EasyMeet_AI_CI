@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-17 — use Zoom's documented whole-second UTC start_time format and safely repair an exact marker-matched meeting when only the start time differs (source head 0d52a761e832a24867c0d8f494244c09ae2a9e83) [phase5-only] [source-ref=phase-5/workflow-automation].`
+**CI trigger marker:** `2026-12-17 — use whole-second Zoom UTC start_time serialization, reject sub-second values before request dispatch, and safely repair the exact marker-matched Zoom meeting (source head 9327dbf05f9ba96129a9962cd47bb391b06e1442) [phase5-only] [source-ref=phase-5/workflow-automation].`
 
 ## Security boundaries
 
