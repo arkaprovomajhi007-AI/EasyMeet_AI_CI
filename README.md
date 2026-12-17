@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-17 — Migration reconciliation fix: compare canonical target emailLowercase against legacy email, detect duplicate target emails without map overwrite, normalise migration search keys consistently, and add regression tests (source head d81444eb9269a6a7e18d9de9ac5300e87f302f1c) [phase5-only] [source-ref=feature/admin-console-migration-composer].`
+**CI trigger marker:** `2026-12-17 — Migration now reconciles pre-existing organisation employee records by canonical email only when normalised display name, department, team, designation and status match; keeps the current organisation employee ID and records legacy-to-canonical ID mapping; profile mismatches remain conflicts. Regression tests cover same-profile and mismatch cases (source head 02557efbb0dd49f1b6417cb2e339c2fdd5551a6d) [phase5-only] [source-ref=feature/admin-console-migration-composer].`
 
 ## Security boundaries
 
