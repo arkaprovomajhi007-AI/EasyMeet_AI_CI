@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-17 — validate admin full-workspace capabilities, legacy membership guard semantics, V2 owner gate, Webex scope contracts and secure invitation fragments (source head 603012d0a901ec4b35c906c380251865e5c6217c) [phase5-only] [source-ref=feature/multi-organiser-admin-control].`
+**CI trigger marker:** `2026-12-17 — validate Webex signed meeting-ended webhook, instance-bound attendance/transcript lifecycle, OAuth webhook registration and config-secret wiring (source head 46062302d5166662ef13aadf5b8e01c7fc213d19) [phase5-only] [source-ref=phase-5/workflow-automation].`
 
 ## Security boundaries
 
