@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-17 — Final validation of direct employee access-role workflow, verified-email membership provisioning, recipient-only surface, Assistant workspace authorisation/layout and mention skeleton loading; implementation log recorded (source head e38c0cd3fbf901cab0d4e9877efad4b5a33a902b) [phase5-only] [source-ref=feature/admin-console-migration-composer].`
+**CI trigger marker:** `2026-12-18 — Restore exact Phase 5 composer sizing/position and validate protected administrator access recovery, capability-gated Admin Panel and membership-status diagnostics (source head 9b3ed148de7819536ee3d74443ce65ae0eb52650) [phase5-only] [source-ref=feature/admin-console-migration-composer].`
 
 ## Security boundaries
 
