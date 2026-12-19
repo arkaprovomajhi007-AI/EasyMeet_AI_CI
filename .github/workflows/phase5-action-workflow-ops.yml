@@ -1,0 +1,89 @@
+name: Phase 5 staging action-workflow operations
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Coarse 15-minute cadence. This is best-effort, not a real-time guarantee.
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase5-staging-action-workflow-operations
+  cancel-in-progress: false
+
+jobs:
+  dispatch-and-monitor:
+    # Keep the scheduled job dormant until the Phase 5 API has been deployed
+    # and the operator has explicitly enabled the repository variable.
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.EASYMEET_STAGING_DISPATCH_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate operations secret
+        shell: bash
+        env:
+          JOB_SECRET: ${{ secrets.ACTION_WORKFLOW_JOB_SECRET }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${JOB_SECRET}" ]]; then
+            echo "::error::ACTION_WORKFLOW_JOB_SECRET is not configured in the EasyMeet_AI_CI repository."
+            exit 1
+          fi
+
+      - name: Dispatch bounded tenant workflow jobs
+        id: dispatch
+        shell: bash
+        env:
+          API_BASE_URL: https://easymeet-api-preview.onrender.com
+          JOB_SECRET: ${{ secrets.ACTION_WORKFLOW_JOB_SECRET }}
+        run: |
+          set -euo pipefail
+          response="$(curl --fail-with-body --silent --show-error --max-time 120 \
+            -X POST "${API_BASE_URL%/}/api/v1/internal/maintenance/action-workflows/dispatch" \
+            -H "Authorization: Bearer ${JOB_SECRET}" \
+            -H "Content-Type: application/json" \
+            --data '{"limit":10}')"
+          printf '%s' "${response}" | jq -e '
+            (.completed | type == "number") and
+            (.failedOrRetried | type == "number") and
+            (.reconciled | type == "number") and
+            (.leaseLost | type == "number") and
+            (.processed | type == "number")
+          ' >/dev/null
+          {
+            echo "## Phase 5 action-workflow dispatch"
+            echo ""
+            printf '%s\n' "${response}" | jq -r '"Processed: \(.processed) · completed: \(.completed) · retried/failed: \(.failedOrRetried) · reconciled: \(.reconciled) · lease lost: \(.leaseLost)"'
+            printf '%s\n' "${response}" | jq -r '"Organiser partitions: \(.processedPartitions) · more pages: \(.membershipScanHasMore)"'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Inspect aggregate workflow health
+        shell: bash
+        env:
+          API_BASE_URL: https://easymeet-api-preview.onrender.com
+          JOB_SECRET: ${{ secrets.ACTION_WORKFLOW_JOB_SECRET }}
+        run: |
+          set -euo pipefail
+          response="$(curl --fail-with-body --silent --show-error --max-time 120 \
+            "${API_BASE_URL%/}/api/v1/internal/maintenance/action-workflows/health" \
+            -H "Authorization: Bearer ${JOB_SECRET}")"
+          printf '%s' "${response}" | jq -e '
+            (.healthy | type == "boolean") and
+            (.failedJobCount | type == "number") and
+            (.unknownOutcomeCount | type == "number") and
+            (.scannedOrganiserPartitions | type == "number") and
+            (.saturatedOrganiserCount | type == "number")
+          ' >/dev/null
+          {
+            echo ""
+            echo "## Phase 5 workflow health"
+            echo ""
+            printf '%s\n' "${response}" | jq -r '"Healthy: \(.healthy) · scanned organiser partitions: \(.scannedOrganiserPartitions) · failed jobs: \(.failedJobCount) · unknown outcomes: \(.unknownOutcomeCount) · saturated partitions: \(.saturatedOrganiserCount)"'
+            printf '%s\n' "${response}" | jq -r '"Health-page continuation available: \(.membershipScanHasMore) · checked at: \(.checkedAt)"'
+          } >> "$GITHUB_STEP_SUMMARY"
+          printf '%s' "${response}" | jq -e '.healthy == true and .saturatedOrganiserCount == 0' >/dev/null || {
+            echo "::error::Phase 5 staging workflow health reports failed/unknown outcomes or a saturated organiser partition. Use the owner-scoped Workflows page and the reconciliation runbook; do not blindly replay unknown outcomes."
+            exit 1
+          }
