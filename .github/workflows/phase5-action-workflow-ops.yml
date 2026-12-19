@@ -17,7 +17,7 @@ jobs:
   dispatch-and-monitor:
     # Keep the scheduled job dormant until the Phase 5 API has been deployed
     # and the operator has explicitly enabled the repository variable.
-    if: ${{ github.event_name == 'workflow_dispatch' || vars.EASYMEET_STAGING_DISPATCH_ENABLED == 'true' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.EASYMEET_PHASE5_SCHEDULER_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
