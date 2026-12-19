@@ -58,6 +58,10 @@ jobs:
             printf '%s\n' "${response}" | jq -r '"Processed: \(.processed) · completed: \(.completed) · retried/failed: \(.failedOrRetried) · reconciled: \(.reconciled) · lease lost: \(.leaseLost)"'
             printf '%s\n' "${response}" | jq -r '"Organiser partitions: \(.processedPartitions) · more pages: \(.membershipScanHasMore)"'
           } >> "$GITHUB_STEP_SUMMARY"
+          printf '%s' "${response}" | jq -e '.failedOrRetried == 0 and .leaseLost == 0' >/dev/null || {
+            echo "::error::The dispatcher reported failed/retried work or lost leases. Inspect the owner-scoped workflow records before continuing."
+            exit 1
+          }
 
       - name: Inspect aggregate workflow health
         shell: bash
