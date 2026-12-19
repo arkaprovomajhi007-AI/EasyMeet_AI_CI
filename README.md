@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-19 — Phase 5 exact-head validation after removing all directory invitation/acceptance paths and adding live role/permission refresh for signed-in employees. Covers direct verified-email onboarding, immediate role propagation, two-person Administrator approvals, legacy Admin non-escalation, tenant dispatch and MoM paging, bare-@ lookup, provider-health paging, alert pagination and workflow diagnostics (source head c0a8068de55ecd3dfd9198e750f27ceec28fe952) [phase5-only] [source-ref=phase-5/workflow-automation].`
+**CI trigger marker:** `2026-12-19 — Phase 5 route audit hardening: invitation-free directory writes, tenant-bound Agent Runtime sessions/approvals/checkpoints, organisation-separated assistant cache, direct administrator provisioning and suspension blocked outside two-person governance, plus exact endpoint regression review (source head 7197e790f0617d3f75c04620376b0c362b2c14fa) [phase5-only] [source-ref=phase-5/workflow-automation].`
 
 ## Security boundaries
 
