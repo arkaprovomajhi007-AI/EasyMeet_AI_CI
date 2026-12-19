@@ -110,6 +110,10 @@ jobs:
       - name: Frontend type-check
         working-directory: source
         run: bun run lint
+      - name: Frontend membership access state regression tests
+        if: matrix.target == 'phase5'
+        working-directory: source
+        run: bun test src/services/membershipAccessStatus.test.mjs
 
       - name: Frontend conversation draft-sync regression tests
         if: matrix.target == 'phase3' || matrix.target == 'phase5'
