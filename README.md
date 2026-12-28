@@ -34,3 +34,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 - The private source token is used only for checkout and is not persisted in the checkout configuration.
 - Do not add private application files, provider credentials, Firebase secrets, OAuth secrets or production data to this public repository.
 - Deployments, production operations and live provider acceptance remain separate release gates.
+
+<!-- automated phase6 validation trigger -->
