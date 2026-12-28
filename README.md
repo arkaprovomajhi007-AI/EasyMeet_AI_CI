@@ -36,3 +36,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 - Deployments, production operations and live provider acceptance remain separate release gates.
 
 <!-- automated phase6 validation trigger -->
+
+<!-- automated phase6 validation retry 2 -->
