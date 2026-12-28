@@ -76,3 +76,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 <!-- automated phase6 validation batch 15: reconcile email suite regressions and validate current delivery path [phase6-only] [source-ref=phase-6/final-readiness] -->
 <!-- phase6-validation-20: final email disclaimer and Firestore outbox index regression validation -->
+
+<!-- automated phase6 validation batch 16: preserve Microsoft delegated scopes and finalize email status safeguards [phase6-only] [source-ref=phase-6/final-readiness] -->
