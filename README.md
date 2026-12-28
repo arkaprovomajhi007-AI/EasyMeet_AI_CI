@@ -66,3 +66,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 14: guarded MoM email worker, grants and consent [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- automated phase6 validation batch 15: email delivery worker test suite [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- automated phase6 validation batch 16: Firestore email outbox emulator and index checks [phase6-only] [source-ref=phase-6/final-readiness] -->
