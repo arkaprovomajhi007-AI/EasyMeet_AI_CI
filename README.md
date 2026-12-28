@@ -50,3 +50,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 6 -->
 
 <!-- automated phase6 validation batch 7 -->
+
+<!-- automated phase6 validation batch 8: transcript lifecycle diagnostic stage regression [phase5-only] [source-ref=phase-6/final-readiness] -->
