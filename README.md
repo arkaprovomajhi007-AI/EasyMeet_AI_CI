@@ -58,3 +58,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 10: lockfile-aligned dependency upgrades and diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- automated phase6 validation batch 11: verify corrected UTF-8 lockfile and runtime dependencies [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- automated phase6 validation batch 12: fix MoM source-key idempotent replay [phase6-only] [source-ref=phase-6/final-readiness] -->
