@@ -54,3 +54,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 8: transcript lifecycle diagnostic stage regression [phase5-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- automated phase6 validation batch 9: post-type-fix validation and dependency audit [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- automated phase6 validation batch 10: lockfile-aligned dependency upgrades and diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
