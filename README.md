@@ -84,3 +84,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 <!-- automated phase6 validation batch 18: validate current typed mail worker, OAuth upgrade and Firestore reset fixtures [phase6-only] [source-ref=phase-6/final-readiness] -->
 <!-- phase6-validation-22: remove duplicate Firestore reset email outbox assertion and validate current branch -->
+
+<!-- automated phase6 validation batch 19: remove duplicate reset outbox assertion and validate latest release head [phase6-only] [source-ref=phase-6/final-readiness] -->
