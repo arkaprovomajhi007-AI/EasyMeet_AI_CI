@@ -103,3 +103,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-30: revalidate all Phase 6 source after Webex identity helper type fix -->
 
 <!-- phase6-validation-31: validate latest Webex mapping writer type narrowing and all prior fixes -->
+
+<!-- phase6-validation-32: validate completed-meeting event wakeups for both transcript and MoM workers -->
