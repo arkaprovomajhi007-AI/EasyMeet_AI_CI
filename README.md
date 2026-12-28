@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-28 — Re-run exact Phase 6 validation after narrowing the Webex identity helper type [phase6-only] [source-ref=phase-6/final-readiness].`
+**CI trigger marker:** `2026-12-28 — Revalidate Phase 6 after passing the required Webex webhook ID explicitly to its mapping writer [phase6-only] [source-ref=phase-6/final-readiness].`
 
 ## Security boundaries
 
@@ -101,3 +101,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-29: isolate shared provider OAuth fixtures and re-run exact source validation -->
 
 <!-- phase6-validation-30: revalidate all Phase 6 source after Webex identity helper type fix -->
+
+<!-- phase6-validation-31: validate latest Webex mapping writer type narrowing and all prior fixes -->
