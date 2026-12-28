@@ -75,3 +75,4 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-18: revalidate the current Phase 6 branch after aligning email outbox and OAuth regression assertions -->
 
 <!-- automated phase6 validation batch 15: reconcile email suite regressions and validate current delivery path [phase6-only] [source-ref=phase-6/final-readiness] -->
+<!-- phase6-validation-20: final email disclaimer and Firestore outbox index regression validation -->
