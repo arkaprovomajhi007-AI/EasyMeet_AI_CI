@@ -72,3 +72,4 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 17: correct outbox record syntax [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- automated phase6 validation batch 14: mail outbox, scoped OAuth consent, UI status and worker regressions [phase6-only] [source-ref=phase-6/final-readiness] -->
+<!-- phase6-validation-18: revalidate the current Phase 6 branch after aligning email outbox and OAuth regression assertions -->
