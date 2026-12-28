@@ -153,6 +153,40 @@ jobs:
       - name: Install Firebase CLI
         run: npm install --global firebase-tools
 
+      - name: Report server dependency vulnerabilities (diagnostic)
+        working-directory: source/server
+        shell: bash
+        run: |
+          for scope in all production; do
+            audit_args=()
+            if [[ "$scope" == "production" ]]; then
+              audit_args+=(--omit=dev)
+            fi
+            set +e
+            npm audit "${audit_args[@]}" --json > "/tmp/easymeet-audit-$scope.json"
+            audit_status=$?
+            set -e
+            SCOPE="$scope" AUDIT_STATUS="$audit_status" node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          const scope = process.env.SCOPE;
+          const report = JSON.parse(fs.readFileSync(`/tmp/easymeet-audit-${scope}.json`, "utf8"));
+          const counts = report.metadata?.vulnerabilities ?? {};
+          console.log(`npm audit (${scope}): ${JSON.stringify(counts)}; command exit=${process.env.AUDIT_STATUS}`);
+          for (const [name, item] of Object.entries(report.vulnerabilities ?? {})) {
+            console.log(JSON.stringify({
+              package: name,
+              severity: item.severity,
+              direct: item.isDirect,
+              range: item.range,
+              fixAvailable: item.fixAvailable,
+              via: (item.via ?? []).map((entry) => typeof entry === "string"
+                ? entry
+                : { title: entry.title, url: entry.url, range: entry.range, severity: entry.severity })
+            }));
+          }
+          NODE
+          done
+
       - name: Server unit and Firestore emulator tests
         working-directory: source/server
         run: firebase emulators:exec --only firestore --project demo-easymeet-firestore-rules --config ../firebase.emulator.json "npm test"
