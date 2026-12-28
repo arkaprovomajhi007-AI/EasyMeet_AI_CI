@@ -26,7 +26,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
-**CI trigger marker:** `2026-12-28 — Validate the Phase 6 server-only Firestore rules fixture for Google and Webex secrets, OAuth state, webhook mappings and the share-email outbox [phase6-only] [source-ref=phase-6/final-readiness].`
+**CI trigger marker:** `2026-12-28 — Validate tenant-wide cross-organiser scheduling conflicts and attendee-only overlap semantics [phase6-only] [source-ref=phase-6/final-readiness].`
 
 ## Security boundaries
 
@@ -87,3 +87,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 <!-- automated phase6 validation batch 19: remove duplicate reset outbox assertion and validate latest release head [phase6-only] [source-ref=phase-6/final-readiness] -->
 <!-- phase6-validation-23: validate transcript lifecycle import/enqueue counters and MoM generation outcome telemetry -->
+
+<!-- phase6-validation-24: tenant-wide conflict query, collection-group index, different-attendee same-slot and shared-attendee cross-organiser regressions -->
