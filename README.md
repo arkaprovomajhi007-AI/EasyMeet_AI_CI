@@ -68,3 +68,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- automated phase6 validation batch 15: email delivery worker test suite [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- automated phase6 validation batch 16: Firestore email outbox emulator and index checks [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- automated phase6 validation batch 17: correct outbox record syntax [phase6-only] [source-ref=phase-6/final-readiness] -->
