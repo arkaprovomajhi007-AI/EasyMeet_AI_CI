@@ -158,3 +158,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-50: persist scope changes returned during OAuth refresh; rerun independent attendance consent and Gmail provider diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+
+<!-- phase6-validation-51: use the same tenant-scoped active employee snapshot to resolve department/team mentions; tolerate normalised label casing and stale lowercase search fields [phase6-only] [source-ref=phase-6/final-readiness] -->
