@@ -127,3 +127,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-36: validate selected @mention forwarding, targeted email-status polling, and access panel state retention on the final readiness branch [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+
+<!-- phase6-validation-37: rerun exact Phase 6 after moving selected @mention fixture into the future [phase6-only] [source-ref=phase-6/final-readiness] -->
