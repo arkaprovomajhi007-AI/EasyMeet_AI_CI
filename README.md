@@ -148,3 +148,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-45: validate Webex ended-instance polling fallback, automatic webhook registration and early completion repository handling [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- phase6-validation-46: revalidate Webex early-end lifecycle after binding repository method context [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- phase6-validation-47: validate available transcript tile navigation from Meetings details into Intelligence selected transcript view [phase6-only] [source-ref=phase-6/final-readiness] -->
