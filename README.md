@@ -130,3 +130,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-37: rerun exact Phase 6 after moving selected @mention fixture into the future [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- phase6-validation-38: validate grouped transcript evidence, live attendance snapshots, Webex host binding, completed-only Intelligence records, and email rejection diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
