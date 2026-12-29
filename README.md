@@ -109,3 +109,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-33: validate five-minute MoM recovery fix and organiser workflow dispatch stage diagnostics [source-ref=phase-6/fix-mom-one-shot-and-dispatch-index] -->
 
 <!-- phase6-validation-34: validate tenant-scoped follow-up workflow composite index [source-ref=phase-6/fix-followup-workflow-composite-index] -->
+
+<!-- phase6-validation-35: validate API-owned inference mode and expired workflow dispatch index fallback [phase6-only] [source-ref=phase-6/fix-runtime-inference-and-expired-dispatch] -->
