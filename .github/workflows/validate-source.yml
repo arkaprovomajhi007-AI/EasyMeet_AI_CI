@@ -126,6 +126,11 @@ jobs:
         working-directory: source
         run: bun test src/services/conversation*.test.mjs
 
+      - name: Browser session takeover policy regressions
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun test src/services/browserSessionPolicy.test.mjs
+
       - name: Frontend production build
         working-directory: source
         run: bun run build
