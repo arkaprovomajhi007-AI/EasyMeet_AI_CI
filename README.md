@@ -6,12 +6,13 @@ This public repository contains **CI workflows only** for the private applicatio
 
 1. Keep the fine-grained, read-only source token in repository secret `SOURCE_REPO_READ_TOKEN`. Scope it only to the private `EasyMeet_AI` repository with Contents: Read-only permission.
 2. For a manual run, open **Actions → EasyMeet source validation → Run workflow**.
-3. Select `phase3`, `phase4`, `phase5` or `both`. The default is `both`. An optional `source_ref` input validates a review branch instead of the pinned consolidated branch.
+3. Select `phase3`, `phase4`, `phase5`, `phase6` or `both`. The default is `both`. An optional `source_ref` input validates a review branch instead of the pinned consolidated branch.
 
 The workflow pins the source refs:
 - `phase3` → `phase-3/final-consolidated`
 - `phase4` → `phase-4/ai-meeting-intelligence`
 - `phase5` → `phase-5/workflow-automation`
+- `phase6` → `phase-6/final-readiness`
 
 Each target runs frontend type-check/build, server unit and Firestore Emulator tests, server type-check/build, and a server Docker image build. A one-shot lockfile-generation job remains available through the `[generate-server-lock]` push marker.
 
@@ -24,7 +25,7 @@ Each target runs frontend type-check/build, server unit and Firestore Emulator t
 
 ## Automatic run convention
 
-A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]` or `[phase5-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
+A push to `main` in this CI repository that changes either this README or `.github/workflows/validate-source.yml` starts consolidated branch validation. By default it validates Phase 3 and Phase 4. Include `[phase3-only]`, `[phase4-only]`, `[phase5-only]` or `[phase6-only]` in the commit message to validate only that phase. An optional `[source-ref=branch-name]` marker selects the source branch for the selected phase. After a source-only implementation update in the private repository, update the **CI trigger marker** below. The runner still checks out the private source repository read-only and does not copy application source or secrets into this repository.
 
 **CI trigger marker:** `2026-12-29 — Validate null-preserving Webex insight metadata mapping and staging-wide MoM [phase6-only] [source-ref=phase-6/final-readiness]`.
 
@@ -123,3 +124,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation: preserve null speaker attribution on insight read-back and validate the complete current source head [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+
+<!-- phase6-validation-36: validate selected @mention forwarding, targeted email-status polling, and access panel state retention on the final readiness branch [phase6-only] [source-ref=phase-6/final-readiness] -->
