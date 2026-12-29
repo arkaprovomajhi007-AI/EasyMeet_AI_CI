@@ -107,3 +107,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-32: validate completed-meeting event wakeups for both transcript and MoM workers -->
 
 <!-- phase6-validation-33: validate five-minute MoM recovery fix and organiser workflow dispatch stage diagnostics [source-ref=phase-6/fix-mom-one-shot-and-dispatch-index] -->
+
+<!-- phase6-validation-34: validate tenant-scoped follow-up workflow composite index [source-ref=phase-6/fix-followup-workflow-composite-index] -->
