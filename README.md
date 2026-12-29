@@ -152,3 +152,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-47: validate available transcript tile navigation from Meetings details into Intelligence selected transcript view [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- phase6-validation-48: validate transcript navigation and stale availability reset in Meeting details [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+
+<!-- phase6-validation-49: validate independent attendance notice consent, consent revocation, Google OAuth scope freshness and Gmail RPC ErrorInfo diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
