@@ -136,3 +136,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-39: validate single-disclosure evidence rendering in the MoM editing workspace [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- phase6-validation-40: validate Webex ended-event organisation binding using data.orgId instead of the opaque envelope orgId [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- phase6-validation-41: validate per-meeting attendance refresh with explicit retry override, compact Meeting details and Intelligence transcript deletion confirmation [phase6-only] [source-ref=phase-6/final-readiness] -->
