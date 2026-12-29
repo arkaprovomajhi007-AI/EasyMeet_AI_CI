@@ -146,3 +146,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-44: validate Webex early host-ended completion for prebound and newly bound meeting instances [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- phase6-validation-45: validate Webex ended-instance polling fallback, automatic webhook registration and early completion repository handling [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- phase6-validation-46: revalidate Webex early-end lifecycle after binding repository method context [phase6-only] [source-ref=phase-6/final-readiness] -->
