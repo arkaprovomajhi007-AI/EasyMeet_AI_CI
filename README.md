@@ -142,3 +142,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-42: revalidate explicit attendance refresh and transcript control changes after strict TS assertion fix [phase6-only] [source-ref=phase-6/final-readiness] -->
 
 <!-- phase6-validation-43: validate idempotent Firebase auth-state handling and persistent browser-session takeover notices [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+<!-- phase6-validation-44: validate Webex early host-ended completion for prebound and newly bound meeting instances [phase6-only] [source-ref=phase-6/final-readiness] -->
