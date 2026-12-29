@@ -155,3 +155,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-49: validate independent attendance notice consent, consent revocation, Google OAuth scope freshness and Gmail RPC ErrorInfo diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
+
+
+<!-- phase6-validation-50: persist scope changes returned during OAuth refresh; rerun independent attendance consent and Gmail provider diagnostics [phase6-only] [source-ref=phase-6/final-readiness] -->
