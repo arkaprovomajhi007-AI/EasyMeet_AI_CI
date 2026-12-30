@@ -200,3 +200,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-final: validate source 52e44b2cd888134b4288faf794b52c89c7a4c41b after MoM projection, quota circuit and legacy alert paging changes [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
  
 <!-- phase6-validation-final2: validate source 465aff9e24ca95fb368af76fc6bdb016797b31ba after due-time MoM worker and test fixes [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-next: validate source a8822e27936e7649f7aa923491b8ce62d5920a4f after server type-check fixes [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
