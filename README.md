@@ -218,3 +218,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-65: attendance retry-backoff write-amplification regression suite [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-65b: attendance API test syntax fix [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-66: chunked transcript storage, scoped meeting reuse, bounded dismissals and meeting poll reduction [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
