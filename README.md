@@ -18,6 +18,6 @@ The workflow runs frontend type-check/regressions/builds, Firestore Emulator tes
 ## Release boundaries
 A green run validates only the exact source ref checked out by that run. Staging/browser acceptance, organisation provider acceptance, Firebase index/rules deployment and production deployment remain separate release gates. Never add private application source or secrets to this repository.
 
-**CI trigger marker:** `2026-12-30 — Validate the final Claude Phase 6 remediation branch and documented release dispositions [phase6-only] [source-ref=phase-6/claude-review-remediation]`
+**CI trigger marker:** `2026-12-30 — Validate EasyMeet Phase 6 database-efficiency changes [phase6-only] [source-ref=phase-6/database-efficiency]`
 
 <!-- prior history retained in git commit history; this file now carries the current trigger marker -->
