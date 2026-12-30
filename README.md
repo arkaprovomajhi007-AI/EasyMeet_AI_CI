@@ -226,3 +226,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-67: fix emulator findings after chunk storage migration [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-68: final scoped dismissal and membership cooldown fix [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-69: fix dismissal effect membership dependency [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
