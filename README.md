@@ -173,3 +173,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-55: Firestore read/write request instrumentation [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+
+<!-- phase6-validation-56: add worker-level Firestore metrics [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
