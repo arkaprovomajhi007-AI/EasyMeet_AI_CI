@@ -230,3 +230,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-69: fix dismissal effect membership dependency [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-70: unchanged attendance snapshot write suppression and return-contract fix [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-70: attendance stable-snapshot no-op with unavailable retry preservation [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
