@@ -214,3 +214,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-exact: retry exact Claude remediation source head 1bc369b6b9176592e8ee0cab2ade8a7689f7ec12 -->
 
 <!-- phase6-validation-64: visibility-gated Intelligence transcript refresh and final worker audit [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-65: attendance retry-backoff write-amplification regression suite [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
