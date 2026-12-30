@@ -18,6 +18,6 @@ The workflow runs frontend type-check/regressions/builds, Firestore Emulator tes
 ## Release boundaries
 A green run validates only the exact source ref checked out by that run. Staging/browser acceptance, organisation provider acceptance, Firebase index/rules deployment and production deployment remain separate release gates. Never add private application source or secrets to this repository.
 
-**CI trigger marker:** `2026-12-30 — Validate Phase 6 database-efficiency branch at 49ddb89d21b9161e88906ce08aeb3a6c2965e551 [phase6-only] [source-ref=phase-6/database-efficiency]`
+**CI trigger marker:** `2026-12-30 — Validate transcript view cache at d9c8a45d1049f0f94cd92c8c5ab84f07482a49da [phase6-only] [source-ref=phase-6/transcript-view-cache]`
 
 <!-- prior history retained in git commit history; this file now carries the current trigger marker -->
