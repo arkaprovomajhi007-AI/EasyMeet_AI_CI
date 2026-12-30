@@ -188,3 +188,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-60: transcript metadata/ETag and bounded paged reads; transactional due-work queue fixture isolation [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+
+<!-- phase6-validation-61: transcript pagination fixture correction, coalesced email outbox wake-up, and bounded MoM status queries [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
