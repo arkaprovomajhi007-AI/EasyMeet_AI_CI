@@ -216,3 +216,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-64: visibility-gated Intelligence transcript refresh and final worker audit [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-65: attendance retry-backoff write-amplification regression suite [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-65b: attendance API test syntax fix [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
