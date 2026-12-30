@@ -204,3 +204,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-next: validate source a8822e27936e7649f7aa923491b8ce62d5920a4f after server type-check fixes [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-next: validate source b3b8d6048d20dfea39dd1587d3714c3c8ca64e57 after worker log type correction [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-final-exact: validate source e0f4872baed765482488014448d0733d028c1d2f including lease fairness and shared limiter circuit [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
