@@ -196,3 +196,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-62: bounded dismissed-draft compaction; legacy MoM ordering and transcript metadata route test corrections [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-63: validate exact remediation head after transcript cursor and limit parsing fix [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-final: validate source 52e44b2cd888134b4288faf794b52c89c7a4c41b after MoM projection, quota circuit and legacy alert paging changes [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
