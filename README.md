@@ -208,3 +208,5 @@ A push to `main` in this CI repository that changes either this README or `.gith
 <!-- phase6-validation-final-exact: validate source e0f4872baed765482488014448d0733d028c1d2f including lease fairness and shared limiter circuit [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
 
 <!-- phase6-validation-test-isolation: validate source 1bc369b6b9176592e8ee0cab2ade8a7689f7ec12 after backoff fixture isolation [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+<!-- phase6-validation-resume: exact-head validation for 1bc369b6b9176592e8ee0cab2ade8a7689f7ec12 [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
