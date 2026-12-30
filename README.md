@@ -164,3 +164,6 @@ A push to `main` in this CI repository that changes either this README or `.gith
 
 
 <!-- phase6-validation-52: browser-session claim recovery and visibility-aware polling remediation [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
+
+
+<!-- phase6-validation-53: fix review branch frontend typecheck findings [phase6-only] [source-ref=phase-6/claude-review-remediation] -->
