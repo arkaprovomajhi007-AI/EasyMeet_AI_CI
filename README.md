@@ -18,6 +18,6 @@ The workflow runs frontend type-check/regressions/builds, Firestore Emulator tes
 ## Release boundaries
 A green run validates only the exact source ref checked out by that run. Staging/browser acceptance, organisation provider acceptance, Firebase index/rules deployment and production deployment remain separate release gates. Never add private application source or secrets to this repository.
 
-**CI trigger marker:** `2026-12-31 — Validate Webex UI cleanup and release evidence against exact rebased Phase 6 branch [phase6-only] [source-ref=phase-6/webex-ui-cleanup-rebased]`
+**CI trigger marker:** `2026-12-31 — Validate provider status focus-refresh fix and Webex settings cleanup against exact Phase 6 branch [phase6-only] [source-ref=phase-6/webex-ui-cleanup-rebased]`
 
 <!-- prior history retained in git commit history; this file now carries the current trigger marker -->
