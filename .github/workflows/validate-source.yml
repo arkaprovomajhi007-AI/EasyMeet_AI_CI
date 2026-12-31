@@ -1,7 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
-# Revalidate AST Firestore portability inventory scanner after query-order fix; [phase6-only] [source-ref=handoff/deployment-portability].
+# Generate and verify checked-in Firestore portability source inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
   workflow_dispatch:
@@ -212,6 +212,14 @@ jobs:
       - name: Firestore portability inventory extractor tests
         working-directory: source/server
         run: node --import tsx --test test/firestore-portability-inventory.test.ts
+
+      - name: Generate Firestore portability inventory
+        working-directory: source/server
+        run: |
+          npm run audit:firestore-portability -- --source-sha "$(git -C .. rev-parse HEAD)" --output docs/FIRESTORE_PORTABILITY_INVENTORY.json
+          printf "\\nFIRESTORE_PORTABILITY_INVENTORY_BEGIN\\n"
+          cat ../docs/FIRESTORE_PORTABILITY_INVENTORY.json
+          printf "\\nFIRESTORE_PORTABILITY_INVENTORY_END\\n"
 
       - name: Server unit and Firestore emulator tests
         working-directory: source/server
