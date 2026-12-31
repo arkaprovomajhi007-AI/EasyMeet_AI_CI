@@ -1,5 +1,7 @@
 name: EasyMeet source validation
 
+# Phase 6 remediation source-ref validation trigger (2026-12-31).
+
 on:
   workflow_dispatch:
     inputs:
