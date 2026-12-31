@@ -134,7 +134,7 @@ jobs:
       - name: Provider transcript probe refresh policy regressions
         if: matrix.target == 'phase6'
         working-directory: source
-        run: bun test src/hooks/providerTranscriptProbePolicy.test.ts
+        run: bun test src/hooks/providerTranscriptProbePolicy.test.mjs
 
       - name: Frontend production build
         working-directory: source
