@@ -131,6 +131,11 @@ jobs:
         working-directory: source
         run: bun test src/services/browserSessionPolicy.test.mjs
 
+      - name: Provider transcript probe refresh policy regressions
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun test src/hooks/providerTranscriptProbePolicy.test.ts
+
       - name: Frontend production build
         working-directory: source
         run: bun run build
