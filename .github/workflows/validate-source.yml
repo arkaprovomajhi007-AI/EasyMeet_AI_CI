@@ -1,7 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
-# TDD red run for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
+# Green verification for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
   workflow_dispatch:
