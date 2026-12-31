@@ -1,6 +1,6 @@
 name: EasyMeet source validation
 
-# Phase 6 remediation source-ref validation trigger (2026-12-31).
+# Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
 
 on:
   workflow_dispatch:
