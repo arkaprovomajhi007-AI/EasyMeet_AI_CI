@@ -1,6 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
+# Portability validation: use [phase6-only] [source-ref=handoff/deployment-portability] on this CI repo.
 
 on:
   workflow_dispatch:
