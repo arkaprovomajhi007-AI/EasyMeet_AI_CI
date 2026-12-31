@@ -1,7 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
-# Generate and verify checked-in Firestore portability source inventory; [phase6-only] [source-ref=handoff/deployment-portability].
+# TDD red run for generated-doc-ID line and direct read/write inventory checks; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
   workflow_dispatch:
