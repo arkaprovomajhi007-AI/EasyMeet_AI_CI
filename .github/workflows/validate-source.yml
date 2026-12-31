@@ -201,6 +201,10 @@ jobs:
           NODE
           done
 
+      - name: Portability contract dependency and adapter boundary test
+        working-directory: source/server
+        run: node --import tsx --test test/handoff-port-boundaries.test.ts
+
       - name: Server unit and Firestore emulator tests
         working-directory: source/server
         run: firebase emulators:exec --only firestore --project demo-easymeet-firestore-rules --config ../firebase.emulator.json "npm test"
