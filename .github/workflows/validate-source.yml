@@ -1,7 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
-# Green validation: transitive contract import graph scanner and complete portability regression suite; [phase6-only] [source-ref=handoff/deployment-portability].
+# Revalidate neutral projection contracts and transitive import mutation guard; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
   workflow_dispatch:
