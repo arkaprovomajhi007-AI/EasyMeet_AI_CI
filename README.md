@@ -20,4 +20,6 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 **CI trigger marker:** `2026-12-31 — Validate final Phase 6 provider settings retry and stale-state protection [phase6-only] [source-ref=phase-6/webex-ui-cleanup-rebased]`
 
+**CI trigger marker:** `2026-12-31 — Validate transcript retention and stable provider probe identity [phase6-only] [source-ref=phase-6/webex-ui-cleanup-rebased]`
+
 <!-- prior history retained in git commit history; this file now carries the current trigger marker -->
