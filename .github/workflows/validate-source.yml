@@ -1,7 +1,7 @@
 name: EasyMeet source validation
 
 # Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
-# Revalidate neutral projection contracts, transitive import mutation guard, and MoM ID golden vectors; [phase6-only] [source-ref=handoff/deployment-portability].
+# TDD red run for Firestore portability inventory extractor; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
   workflow_dispatch:
@@ -208,6 +208,10 @@ jobs:
       - name: Meeting minutes deterministic ID golden vectors
         working-directory: source/server
         run: node --import tsx --test test/owner-meeting-minutes-id.test.ts
+
+      - name: Firestore portability inventory extractor tests
+        working-directory: source/server
+        run: node --import tsx --test test/firestore-portability-inventory.test.ts
 
       - name: Server unit and Firestore emulator tests
         working-directory: source/server
