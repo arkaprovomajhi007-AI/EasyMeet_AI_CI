@@ -193,6 +193,11 @@ jobs:
         working-directory: source/server
         run: npm ci --no-audit --no-fund
 
+      - name: Profile B deployment secret-boundary regression tests
+        if: matrix.target == 'phase6'
+        working-directory: source/server
+        run: node --import tsx --test test/portable-deployment-package.test.ts
+
       - name: Validate portable PostgreSQL migrations and RLS
         if: matrix.target == 'phase6'
         working-directory: source/server
