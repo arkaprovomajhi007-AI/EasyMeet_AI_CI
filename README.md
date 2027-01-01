@@ -132,3 +132,6 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 
 **CI trigger marker:** `2027-01-01 — Generate reproducible server lockfile for tldts 7.6.10 on handoff/deployment-portability at 14e2450246a7d49b77687dee14a8c621f59bceda [generate-server-lock] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-01 — RED validation for explicit OIDC_LOCALHOST_TEST_MODE and loopback restrictions at 04f0ac5967df4a276f1706ca9d2646a540666380 [phase6-only] [source-ref=handoff/deployment-portability]`
