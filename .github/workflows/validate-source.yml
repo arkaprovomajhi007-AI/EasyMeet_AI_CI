@@ -157,6 +157,21 @@ jobs:
         working-directory: source
         run: bun run build
 
+      - name: Portable customer frontend build
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun run build:portable
+
+      - name: Verify portable bundle excludes Firebase client modules
+        if: matrix.target == 'phase6'
+        working-directory: source
+        shell: bash
+        run: |
+          if grep -R -E 'firebase/(app|auth|firestore)|VITE_FIREBASE_' dist-portable/assets; then
+            echo "The customer-managed frontend must not bundle Firebase client modules or Firebase web configuration." >&2
+            false
+          fi
+
       - name: Synthetic-only staging build
         working-directory: source
         run: bun run build:staging
