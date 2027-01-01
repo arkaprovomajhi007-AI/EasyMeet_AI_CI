@@ -72,3 +72,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Re-run exact portability validation after fixing the portable PostgreSQL job-fence assertion at 8e3bae23f9c02ec56b00ebaee070dda944461cdb [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Run live PostgreSQL 16 schema migration, RLS, recipient-isolation, retention and queue smoke tests against portability branch HEAD 366d1ce43a07e0933a1783c3292b346a131f8864 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Re-run PostgreSQL 16 migration/RLS smoke after creating approved-MoM predicate before dependent recipient policies at 9c02e03befba44b8f8ffebd27b35310e57816411 [phase6-only] [source-ref=handoff/deployment-portability]`
