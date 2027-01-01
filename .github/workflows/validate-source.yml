@@ -1,6 +1,6 @@
 name: EasyMeet source validation
 
-# Exact-head validation request: Profile B portability branch; source ref comes from the triggering commit message.
+# Exact-head validation request: Profile B portability branch; use the precise triggering source ref.
 # Green verification for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
