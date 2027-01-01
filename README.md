@@ -56,3 +56,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Diagnose active MoM key persistence and replay lookup at 49888b24e62664c14ff4a145d7428848d2359c14 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate active-key persistence probe and duplicate-property correction at 1e50c0b2fdd9284d0c2b0d03d498c32adb700b98 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Inspect active MoM grant key across same-key replay and new UUID at b9ae86e76abfa02433114b8ec55eeeae98b9503a [phase6-only] [source-ref=handoff/deployment-portability]`
