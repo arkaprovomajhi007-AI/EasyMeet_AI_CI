@@ -120,3 +120,6 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Revalidate PostgreSQL meeting drafts and OIDC after correcting the MeetingSummary contract import at f93cce0dd49c27d9d8161f913b10678e9062153b [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Verify full portable Profile B test/typecheck/build after Firebase fixture compatibility correction at 875f453a3165860ece95aa76d943bcae0f4a12f2 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-01 — Revalidate full Profile B source after parity-migration regex test correction at 45511fc880d4188fff6b741c2ceaab1e1d05e7c0 [phase6-only] [source-ref=handoff/deployment-portability]`
