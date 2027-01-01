@@ -36,3 +36,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Exact-head verification of approved-MoM share idempotency at 2e29a721327578bae025e23c1d54835a78fb219a [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Revalidate approved-MoM share idempotency after frontend syntax correction at c84b0c7d34573e0c67b5faa8b2fe092a3b86f63c [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Revalidate approved-MoM replay after updating existing server and route fixtures at fb2caff002db3408b580e59699f93f97410f34a6 [phase6-only] [source-ref=handoff/deployment-portability]`
