@@ -80,3 +80,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Generate the pinned server lockfile with pg 8.23.1 and @types/pg 8.23.1 for handoff/deployment-portability [generate-server-lock] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate exact portability HEAD with generated pg 8.23.1 lockfile now committed at 8f7ce673691a8115371b06b15962d6e71ebfb8c6 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Validate exact portable branch head 6b1813bdcd29c56e9ab4ce42a308273276f952cd: PostgreSQL 16 migrations/RLS smoke, TypeScript, full tests and container build [phase6-only] [source-ref=handoff/deployment-portability]`
