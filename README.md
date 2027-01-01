@@ -88,3 +88,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Validate explicit-null organisation normalization for legacy artifact grants at ae0a3ce41941f0e30070862a70fcd4389c5981db [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate PostgreSQL RLS migration delimiter correction at 06a573da01c831deeefc870b39564fe401aca439 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Run PostgreSQL 16 migration, RLS, grant and dispatch smoke suite at d836430021fe693dd6dd505f8d74445870f1d43c [phase6-only] [source-ref=handoff/deployment-portability]`
