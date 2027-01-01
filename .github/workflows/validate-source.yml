@@ -189,6 +189,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends postgresql-client
           psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/001_portable_core.sql
           psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/002_portable_rls_and_dispatch.sql
+           psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/003_oidc_identity_and_sessions.sql
           psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/tests/001_security_smoke.sql
 
       - name: Install Firebase CLI
