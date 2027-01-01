@@ -52,3 +52,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Exact-head verification of unique active MoM recipient/revision grants at b394e4aeea3e20feceb706e93dcfb08437e88ac4 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Exact-head verification of organisation-scoped active MoM grant keys at bf040103721d3d6432ced2d1bc74520ee05ce551 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Diagnose active MoM key persistence and replay lookup at 49888b24e62664c14ff4a145d7428848d2359c14 [phase6-only] [source-ref=handoff/deployment-portability]`
