@@ -110,3 +110,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Validate Profile B meetings list, four-stage migrations, OIDC and RLS on exact source head 5d0cadc6376aeae7a24842d0110fd77311164718 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Exact-head validation after meetings adapter import cleanup at 9cbd3b43f6e00aed1e5f26bca863efd3a6119e50 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Exact-head validation of Profile B meetings API and backwards-compatible Firebase config fixtures at 1ce610a2c78150e4d22e0d06955bec402baaabdc [phase6-only] [source-ref=handoff/deployment-portability]`
