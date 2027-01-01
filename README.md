@@ -76,3 +76,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Re-run PostgreSQL 16 migration/RLS smoke after creating approved-MoM predicate before dependent recipient policies at 9c02e03befba44b8f8ffebd27b35310e57816411 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Rerun live PostgreSQL migrations after correcting the early approved-MoM function dollar-quote delimiter at f8c2dd86b2ff6e2dc1e4b54946d12797c0b906d7 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Generate the pinned server lockfile with pg 8.23.1 and @types/pg 8.23.1 for handoff/deployment-portability [generate-server-lock] [source-ref=handoff/deployment-portability]`
