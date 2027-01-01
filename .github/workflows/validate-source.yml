@@ -279,6 +279,11 @@ jobs:
         working-directory: source/server
         run: docker build --tag easymeet-ai-server-ci:${{ matrix.target }} .
 
+      - name: Build combined portable customer-managed Docker image
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: docker build --file Dockerfile.portable --tag easymeet-profile-b-ci:${{ matrix.target }} .
+
   generate-server-lock:
     name: Generate server npm lockfile
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[generate-server-lock]')
