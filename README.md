@@ -84,3 +84,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Validate exact portable branch head 6b1813bdcd29c56e9ab4ce42a308273276f952cd: PostgreSQL 16 migrations/RLS smoke, TypeScript, full tests and container build [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate Postgres/OIDC profile startup, SSL config, profile tests, PostgreSQL 16 migrations/RLS and full source build at d66a1323bdd05825c866d749e3de82e1a66c370b [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Validate explicit-null organisation normalization for legacy artifact grants at ae0a3ce41941f0e30070862a70fcd4389c5981db [phase6-only] [source-ref=handoff/deployment-portability]`
