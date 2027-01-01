@@ -68,3 +68,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Validate portable PostgreSQL schema/RLS structural tests and envelope-key rotation implementation at f64c84c43442924add21b41aef469a4742f40cc9 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Exact-head validation after allowing authenticated empty AES-GCM payloads; includes portable PostgreSQL/RLS structural regression suite at 66f81b38b5f54df5c72f1f6d94f0b4a385ee82cd [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Re-run exact portability validation after fixing the portable PostgreSQL job-fence assertion at 8e3bae23f9c02ec56b00ebaee070dda944461cdb [phase6-only] [source-ref=handoff/deployment-portability]`
