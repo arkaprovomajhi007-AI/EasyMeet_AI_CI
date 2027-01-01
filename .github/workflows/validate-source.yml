@@ -1,6 +1,6 @@
 name: EasyMeet source validation
 
-# Exact-head validation request: Profile B approved-MoM outbox stale-lease retry/cancel fencing regression.
+# Exact-head validation request: Profile B membership approvals, owner dismissals, explicit session takeover and role separation migration 007.
 # Green verification for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
