@@ -123,3 +123,6 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 
 **CI trigger marker:** `2027-01-01 — Revalidate full Profile B source after parity-migration regex test correction at 45511fc880d4188fff6b741c2ceaab1e1d05e7c0 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-01 — Revalidate full Profile B source after null-safe membership approval test assertion correction at 6611d78d4d067a2eeebfb8c981cc165c8bc20e5a [phase6-only] [source-ref=handoff/deployment-portability]`
