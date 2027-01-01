@@ -28,3 +28,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — TDD red check for expired MoM outbox leases at 1a51552b34df9516b9a0ca15c58941132a906da5 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — TDD red re-run after isolating expired outbox lease emulator fixtures at 54f7d939b478157d7d7b61b633e16368d7d7cb07 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Exact-head validation of expired MoM outbox lease fencing at bc496660209413b2274bfa1e7d538e16574b9f15 [phase6-only] [source-ref=handoff/deployment-portability]`
