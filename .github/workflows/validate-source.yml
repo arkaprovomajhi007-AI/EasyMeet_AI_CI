@@ -1,6 +1,6 @@
 name: EasyMeet source validation
 
-# Phase 6 final-readiness exact-head validation after PR #83 merge (2026-12-31).
+# Exact-head validation request: Profile B portability branch; source ref comes from the triggering commit message.
 # Green verification for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
