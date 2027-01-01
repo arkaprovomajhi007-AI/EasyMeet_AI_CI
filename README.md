@@ -46,3 +46,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Revalidate vendor-neutral MoM outbox port after adapter assertion correction at 48e98d0321ed62651478e4fd5522edd0348aac3c [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Exact-head verification of MoM replay and vendor-neutral outbox port after fixture corrections at b130a5a0e2a4346c7d3e5302fe3ecdbe6b3e09e6 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — TDD red for unique active MoM grant per approved revision and recipient at 93d8aedf3fb2cd83c5c7930a5804c6f432d775b0 [phase6-only] [source-ref=handoff/deployment-portability]`
