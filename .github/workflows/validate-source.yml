@@ -1,6 +1,6 @@
 name: EasyMeet source validation
 
-# Exact-head validation request: Profile B readiness must require migration 007 parity objects and ownership roles.
+# Exact-head validation request: Profile B parity migration 007, role ownership, RLS smoke tests and readiness gate.
 # Green verification for router and per-route middleware inventory; [phase6-only] [source-ref=handoff/deployment-portability].
 
 on:
