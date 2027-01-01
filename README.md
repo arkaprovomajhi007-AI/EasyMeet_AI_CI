@@ -64,3 +64,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Verify active MoM grant uniqueness response and optional organisation contract typing at 5224b924a51b39ef1fcaa51294e52f30fc9438ff [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate portable envelope encryption, key rewrapping, and configured key-ring loading at 2bed588eb048122963b407d02c0db388ebda976f [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Validate portable PostgreSQL schema/RLS structural tests and envelope-key rotation implementation at f64c84c43442924add21b41aef469a4742f40cc9 [phase6-only] [source-ref=handoff/deployment-portability]`
