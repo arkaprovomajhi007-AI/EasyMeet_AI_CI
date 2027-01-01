@@ -180,17 +180,16 @@ jobs:
 
       - name: Validate portable PostgreSQL migrations and RLS
         if: matrix.target == 'phase6'
-        working-directory: source
+        working-directory: source/server
         env:
           PORTABLE_DATABASE_URL: postgresql://postgres:easymeet-ci-password@127.0.0.1:5432/easymeet_portable_ci
         shell: bash
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends postgresql-client
-          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/001_portable_core.sql
-          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/002_portable_rls_and_dispatch.sql
-           psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/003_oidc_identity_and_sessions.sql
-          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/tests/001_security_smoke.sql
+          npm run build
+          DATABASE_URL="$PORTABLE_DATABASE_URL" DATABASE_SSL_MODE=disable npm run migrate:postgres
+          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f migrations/postgres/tests/001_security_smoke.sql
 
       - name: Install Firebase CLI
         run: npm install --global firebase-tools
