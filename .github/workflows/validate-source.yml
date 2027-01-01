@@ -42,6 +42,20 @@ jobs:
     name: Validate ${{ matrix.target }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: easymeet-ci-password
+          POSTGRES_DB: easymeet_portable_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d easymeet_portable_ci"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
     strategy:
       fail-fast: false
       matrix:
@@ -163,6 +177,19 @@ jobs:
       - name: Install server dependencies
         working-directory: source/server
         run: npm ci --no-audit --no-fund
+
+      - name: Validate portable PostgreSQL migrations and RLS
+        if: matrix.target == 'phase6'
+        working-directory: source
+        env:
+          PORTABLE_DATABASE_URL: postgresql://postgres:easymeet-ci-password@127.0.0.1:5432/easymeet_portable_ci
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends postgresql-client
+          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/001_portable_core.sql
+          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/002_portable_rls_and_dispatch.sql
+          psql "$PORTABLE_DATABASE_URL" -v ON_ERROR_STOP=1 -f server/migrations/postgres/tests/001_security_smoke.sql
 
       - name: Install Firebase CLI
         run: npm install --global firebase-tools
