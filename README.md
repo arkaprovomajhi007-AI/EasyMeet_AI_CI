@@ -98,3 +98,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Exact-head validation of the corrected OIDC migration, login-state browser binding and scope parser at 45ab738b5131d8adca0e6a011978863cf0068bfc [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Exact-head validation of OIDC RS256/PKCE/browser-binding tests and the portable Postgres profile at 76efbf12861556391c5d0f63a757e3ef6eb84e7f [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Validate versioned PostgreSQL migrations, checksum lock and container packaging at bb6f5d4f30bac359485159ab6ce3f2a2596a85fa [phase6-only] [source-ref=handoff/deployment-portability]`
