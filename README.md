@@ -104,3 +104,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Validate Firebase-only adapters, Postgres migration runner and OIDC tests at 2afa90f19ff46eb1d4dd9a39d3e68476c9935f80 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate portable migrations, role-aware readiness and Firebase-only workers at 7ab0d9ada9d4ef2cd5ea6037a3c357cbb714286c [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Re-run complete validation after matching portable key-ring test to explicit failure at 01934cdaa1d1423e3864d1894cf0da58e7cad05e [phase6-only] [source-ref=handoff/deployment-portability]`
