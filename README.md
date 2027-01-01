@@ -129,3 +129,6 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 
 **CI trigger marker:** `2027-01-01 — Run RED test for production OIDC public-suffix/callback-origin preflight at 82fafc9190d93a2039761c564bfd622753eb5d2f [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-01 — Generate reproducible server lockfile for tldts 7.6.10 on handoff/deployment-portability at 14e2450246a7d49b77687dee14a8c621f59bceda [generate-server-lock] [source-ref=handoff/deployment-portability]`
