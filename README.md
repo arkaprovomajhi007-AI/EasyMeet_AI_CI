@@ -94,3 +94,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 **CI trigger marker:** `2027-01-01 — Re-run PostgreSQL 16 RLS smoke suite after owner-scoped transcript-segment grant at 735465afab7021fae2ae84b740bdb3e774f8e5dc [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-01 — Validate worker-bound PostgreSQL claims and concurrency smoke assertions at 21c69c8bad6a257df1ab26e74ac92d58403f8ee5 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-01 — Exact-head validation of the corrected OIDC migration, login-state browser binding and scope parser at 45ab738b5131d8adca0e6a011978863cf0068bfc [phase6-only] [source-ref=handoff/deployment-portability]`
