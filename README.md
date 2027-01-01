@@ -24,3 +24,5 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 <!-- prior history retained in git commit history; this file now carries the current trigger marker -->
 **CI trigger marker:** `2026-12-31 — Validate stable Firebase user identity across provider and transcript refresh effects [phase6-only] [source-ref=phase-6/webex-ui-cleanup-rebased]`
+
+**CI trigger marker:** `2027-01-01 — TDD red check for expired MoM outbox leases at 1a51552b34df9516b9a0ca15c58941132a906da5 [phase6-only] [source-ref=handoff/deployment-portability]`
