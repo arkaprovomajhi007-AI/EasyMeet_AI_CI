@@ -304,3 +304,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — TDD RED: verify JavaScript-compatible dual-profile workspace API transport test at 96b944036803617cbf3f2e5336253b8e05e3c96a [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — Exact-head GREEN: shared dual-profile workspace API auth transport at 9035e31f25c12263d59873ee9a145755ab03340e [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source GREEN check for the OIDC workspace auth client, provider URL validation, cookie-only session bootstrap and takeover contract at a7d26f34164a6967c361899b0066a882f1c96a69 [phase6-only] [source-ref=handoff/deployment-portability]`
