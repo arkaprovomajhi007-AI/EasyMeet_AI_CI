@@ -245,3 +245,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Verify Profile B OIDC approved-MoM share router, full revision read and migration 013 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Revalidate Profile B router type guard and PostgreSQL recipient revision migration 013 [phase6-only] [source-ref=handoff/deployment-portability]`
