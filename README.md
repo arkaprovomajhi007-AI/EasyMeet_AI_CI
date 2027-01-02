@@ -340,3 +340,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** 2027-01-02 — exact-head verification of Profile B employee API, CRUD and authentication test-contract fixes 6dd3405008f1ae2c0097f65e2aba477474baf452 [phase6-only] [source-ref=handoff/deployment-portability]
+
+
+**CI trigger marker:** 2027-01-02 — exact-head validation of Profile B employee CRUD, OIDC regression fixes, provider-default route/RLS and registered migration 018 2509459936d10676707f262981967c2b27bc0d73 [phase6-only] [source-ref=handoff/deployment-portability]
