@@ -185,3 +185,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED: exercise the mounted native-provider meetings route at 06ffc07072d22e33af9d5a7af5def9a9fea3e2a5 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source GREEN: shared provider-aware CSRF origin validator for Profile B meetings, source bf88814d61b18d18605421192ac751a004161d79 [phase6-only] [source-ref=handoff/deployment-portability]`
