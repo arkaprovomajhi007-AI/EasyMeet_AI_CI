@@ -203,3 +203,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Revalidate Profile B approved-MoM PostgreSQL aggregate after FK-correct integration seed [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Validate RLS-safe approved-MoM revocation function, migration 009 and PostgreSQL integration suite [phase6-only] [source-ref=handoff/deployment-portability]`
