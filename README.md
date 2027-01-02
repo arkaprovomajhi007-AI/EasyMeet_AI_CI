@@ -325,3 +325,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** 2027-01-02 — exact-head validation of current Profile B handoff source `1998619878566070f7ff896f458085f2b9307cea` [phase6-only] [source-ref=handoff/deployment-portability]
+
+
+**CI trigger marker:** 2027-01-02 — exact-head validation of corrected encrypted conversation persistence implementation 05b093dca0cb8fbb73f83268325ea62eba3041cc [phase6-only] [source-ref=handoff/deployment-portability]
