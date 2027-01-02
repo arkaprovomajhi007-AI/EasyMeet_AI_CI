@@ -182,7 +182,7 @@ jobs:
         working-directory: source
         shell: bash
         run: |
-          if grep -R -E 'firebase/(app|auth|firestore|ai)|@firebase/|VITE_FIREBASE_' dist-portable/assets; then
+          if grep -R -E 'firebase/|@firebase/|VITE_FIREBASE_' dist-portable/assets; then
             echo "The customer-managed frontend must not bundle Firebase client SDK modules or Firebase web configuration." >&2
             false
           fi
