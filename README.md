@@ -179,3 +179,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED: native-provider Profile B meeting POST origin must be accepted at 46733692a1e6fea6435ab3891191f8d0d3917e36 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED retry with drained HTTP response body for native-provider meetings CSRF at 4ce574bdd24548989858073c2b301477e8c9400e [phase6-only] [source-ref=handoff/deployment-portability]`
