@@ -239,3 +239,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Revalidate Profile B approved-MoM repository with exact recipient meeting scope [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — RED check for Profile B OIDC approved-MoM HTTP adapter [phase6-only] [source-ref=handoff/deployment-portability]`
