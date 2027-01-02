@@ -227,3 +227,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Verify migration 010 SQL quoting and latest approved-MoM outbox worker isolation [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — RED check for Profile B approved-MoM repository candidate, owner-list and recipient-read contracts [phase6-only] [source-ref=handoff/deployment-portability]`
