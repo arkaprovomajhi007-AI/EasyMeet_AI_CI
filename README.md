@@ -290,3 +290,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — TDD RED: specify PostgreSQL worker heartbeat repository/service, worker-instance RLS isolation and readiness gate at c0dfcccab5775114c5d56132ecf44bb931b1a5fb [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — Exact-head GREEN: verify PostgreSQL worker heartbeat repository, supervision, RLS isolation, readiness and portable image at ac05581d46adfeb47ade947769abc052dee2454b [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — TDD RED: validate heartbeat health recovery after successful idle email-worker poll at ee9cbff24d7723edfb4d317287b3968cc3f559a2 [phase6-only] [source-ref=handoff/deployment-portability]`
