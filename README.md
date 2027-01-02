@@ -331,3 +331,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** 2027-01-02 — TDD RED for PostgreSQL conversation workspace adapter regression coverage ae2a224f2830c75ba8b1ec0eaee1d6ee11968d0f [phase6-only] [source-ref=handoff/deployment-portability]
+
+
+**CI trigger marker:** 2027-01-02 — full validation of Profile B employee CRUD, response compatibility, CORS and conversation adapter regression fixes ce0fafe0118c715c90848b2bc7cb1f6a088e43a6 [phase6-only] [source-ref=handoff/deployment-portability]
