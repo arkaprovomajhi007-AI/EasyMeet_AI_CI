@@ -182,3 +182,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED retry with drained HTTP response body for native-provider meetings CSRF at 4ce574bdd24548989858073c2b301477e8c9400e [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: exercise the mounted native-provider meetings route at 06ffc07072d22e33af9d5a7af5def9a9fea3e2a5 [phase6-only] [source-ref=handoff/deployment-portability]`
