@@ -284,3 +284,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — Final exact-head verification: Profile B approved-MoM worker, Compose healthcheck, provider overlays and corrected migration tests at 3f70ad5e173aab782f3537177b956577f3ade83a [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — Re-run exact-head validation after correcting both migration SQL regex expectations at 5eadaf5f0b684980b5df9c71ac3e15f85f6ec6ba [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — Verify final worker implementation and strengthened Profile B migration assertions at e380c468832b445704a16b72a5de2beece4bfc13 [phase6-only] [source-ref=handoff/deployment-portability]`
