@@ -158,6 +158,11 @@ jobs:
         working-directory: source
         run: bun test src/services/oidcWorkspaceAuth.test.mjs
 
+      - name: Profile B bounded session refresh fencing regressions
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun test src/services/sessionRefreshController.test.mjs
+
       - name: Provider transcript probe refresh policy regressions
         if: matrix.target == 'phase6'
         working-directory: source
@@ -177,8 +182,12 @@ jobs:
         working-directory: source
         shell: bash
         run: |
-          if grep -R -E 'firebase/(app|auth|firestore)|VITE_FIREBASE_' dist-portable/assets; then
-            echo "The customer-managed frontend must not bundle Firebase client modules or Firebase web configuration." >&2
+          if grep -R -E 'firebase/(app|auth|firestore|ai)|@firebase/|VITE_FIREBASE_' dist-portable/assets; then
+            echo "The customer-managed frontend must not bundle Firebase client SDK modules or Firebase web configuration." >&2
+            false
+          fi
+          if find dist-portable/assets -type f -iname '*firebase*' -print -quit | grep -q .; then
+            echo "A Firebase-named client asset was emitted into the customer-managed bundle." >&2
             false
           fi
 
