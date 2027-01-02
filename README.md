@@ -307,3 +307,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source GREEN check for the OIDC workspace auth client, provider URL validation, cookie-only session bootstrap and takeover contract at a7d26f34164a6967c361899b0066a882f1c96a69 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source type-check for shared workspace components using profile-neutral WorkspaceAuthUser, at 6df9854c341181a2d61236220d404fb6ccfda862 [phase6-only] [source-ref=handoff/deployment-portability]`
