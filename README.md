@@ -141,3 +141,7 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 
 **CI trigger marker:** `2027-01-01 — RED validation for IANA-reserved example hostnames in OIDC production preflight at ea09bb0616908a0a6bb0a5b4e0e04fbd5096212b [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+<!-- source-validation: oidc-browser-session-red 1798866890838 -->
+Exact-source validation request [phase6-only] [source-ref=handoff/deployment-portability]
