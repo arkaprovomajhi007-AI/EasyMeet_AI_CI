@@ -153,6 +153,11 @@ jobs:
         working-directory: source
         run: bun test src/services/workspaceApiIdentity.test.mjs
 
+      - name: Profile B OIDC workspace authentication regressions
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun test src/services/oidcWorkspaceAuth.test.mjs
+
       - name: Provider transcript probe refresh policy regressions
         if: matrix.target == 'phase6'
         working-directory: source
