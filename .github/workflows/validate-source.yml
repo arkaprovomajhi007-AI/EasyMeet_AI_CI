@@ -307,6 +307,59 @@ jobs:
         working-directory: source
         run: docker build --file Dockerfile.portable --tag easymeet-profile-b-ci:${{ matrix.target }} .
 
+      - name: Validate optional Profile B mail-worker Compose overlays
+        if: matrix.target == 'phase6'
+        working-directory: source
+        shell: bash
+        run: |
+          secrets_dir="$RUNNER_TEMP/easymeet-profile-b-compose-secrets"
+          mkdir -p "$secrets_dir"
+          for secret_name in postgres_admin_password migration_database_url easymeet_api_password easymeet_worker_password application_database_url worker_database_url data_encryption_keys.json oidc_google_client_secret oidc_microsoft_client_secret google_oauth_client_secret google_token_encryption_key microsoft_oauth_client_secret microsoft_token_encryption_key; do
+            : > "$secrets_dir/$secret_name"
+          done
+
+          export POSTGRES_DB=easymeet
+          export POSTGRES_ADMIN_PASSWORD_FILE="$secrets_dir/postgres_admin_password"
+          export MIGRATION_DATABASE_URL_FILE="$secrets_dir/migration_database_url"
+          export EASYMEET_API_PASSWORD_FILE="$secrets_dir/easymeet_api_password"
+          export EASYMEET_WORKER_PASSWORD_FILE="$secrets_dir/easymeet_worker_password"
+          export DATABASE_URL_FILE="$secrets_dir/application_database_url"
+          export WORKER_DATABASE_URL_FILE="$secrets_dir/worker_database_url"
+          export DATA_ENCRYPTION_KEYS_JSON_FILE="$secrets_dir/data_encryption_keys.json"
+          export DATA_ENCRYPTION_ACTIVE_KEY_ID=kek-v1
+          export OIDC_GOOGLE_CLIENT_ID=google-oidc-client
+          export OIDC_GOOGLE_CLIENT_SECRET_FILE="$secrets_dir/oidc_google_client_secret"
+          export OIDC_GOOGLE_REDIRECT_URI=http://localhost:8080/auth/oidc/google/callback
+          export OIDC_MICROSOFT_CLIENT_ID=microsoft-oidc-client
+          export OIDC_MICROSOFT_CLIENT_SECRET_FILE="$secrets_dir/oidc_microsoft_client_secret"
+          export OIDC_MICROSOFT_REDIRECT_URI=http://localhost:8080/auth/oidc/microsoft/callback
+          export OIDC_MICROSOFT_TENANT=common
+          export OIDC_LOCALHOST_TEST_MODE=true
+          export APP_URL=http://localhost:8080
+          export APP_PORT=8080
+          export NODE_ENV=development
+          export APP_ENVIRONMENT=development
+          export DATABASE_SSL_MODE=disable
+          export MIGRATION_DATABASE_SSL_MODE=disable
+          export CORS_ORIGINS=http://localhost:8080
+          export TRUST_PROXY=false
+          export GOOGLE_OAUTH_CLIENT_ID=google-mail-client
+          export GOOGLE_OAUTH_CLIENT_SECRET_FILE="$secrets_dir/google_oauth_client_secret"
+          export GOOGLE_OAUTH_REDIRECT_URI=http://localhost:8080/api/v1/mvp/google/oauth/callback
+          export GOOGLE_TOKEN_ENCRYPTION_KEY_FILE="$secrets_dir/google_token_encryption_key"
+          export MICROSOFT_OAUTH_CLIENT_ID=microsoft-mail-client
+          export MICROSOFT_OAUTH_CLIENT_SECRET_FILE="$secrets_dir/microsoft_oauth_client_secret"
+          export MICROSOFT_OAUTH_REDIRECT_URI=http://localhost:8080/api/v1/mvp/microsoft/oauth/callback
+          export MICROSOFT_OAUTH_TENANT=organizations
+          export MICROSOFT_TOKEN_ENCRYPTION_KEY_FILE="$secrets_dir/microsoft_token_encryption_key"
+
+          docker compose \
+            --file compose.portable.yml \
+            --file compose.portable.mail-worker.yml \
+            --file compose.portable.mail-worker-google.yml \
+            --file compose.portable.mail-worker-microsoft.yml \
+            --profile mail-worker config --quiet
+
   generate-server-lock:
     name: Generate server npm lockfile
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[generate-server-lock]')
