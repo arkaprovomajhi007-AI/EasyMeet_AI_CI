@@ -288,3 +288,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — Verify final worker implementation and strengthened Profile B migration assertions at e380c468832b445704a16b72a5de2beece4bfc13 [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — TDD RED: specify PostgreSQL worker heartbeat repository/service, worker-instance RLS isolation and readiness gate at c0dfcccab5775114c5d56132ecf44bb931b1a5fb [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — Exact-head GREEN: verify PostgreSQL worker heartbeat repository, supervision, RLS isolation, readiness and portable image at ac05581d46adfeb47ade947769abc052dee2454b [phase6-only] [source-ref=handoff/deployment-portability]`
