@@ -230,3 +230,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — RED check for Profile B approved-MoM repository candidate, owner-list and recipient-read contracts [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Re-run approved-MoM repository contract tests after attendee fixture FK ordering correction [phase6-only] [source-ref=handoff/deployment-portability]`
