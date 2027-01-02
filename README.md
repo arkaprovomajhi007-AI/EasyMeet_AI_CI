@@ -161,3 +161,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — GREEN rerun: fix final OIDC session fixture type and validate exact source d2c908c5549ab731cc045ddc1bdad6bd4016eb89 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Provider contract test validation: Google issuer alias/client authentication and Keycloak realm/JWKS rotation at 529132a30cefffdfa2b2c7c841484b8ac0bc6a3f [phase6-only] [source-ref=handoff/deployment-portability]`
