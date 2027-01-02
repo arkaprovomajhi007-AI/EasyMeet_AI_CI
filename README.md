@@ -319,3 +319,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source validation including Profile B workspace repository tenant-context/provider-mapping tests at 0dd1da688d1bfae55eb02873b0f9f98c951b481e [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source recheck after correcting Profile B workspace provider-pairing expectation at fd69592ed59db44703e69d8ea64dc350ff805b73 [phase6-only] [source-ref=handoff/deployment-portability]`
