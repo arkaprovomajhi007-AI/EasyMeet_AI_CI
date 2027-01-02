@@ -206,3 +206,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Validate RLS-safe approved-MoM revocation function, migration 009 and PostgreSQL integration suite [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-head verification for PostgreSQL approved-MoM aggregate and pg_catalog readiness probe [phase6-only] [source-ref=handoff/deployment-portability]`
