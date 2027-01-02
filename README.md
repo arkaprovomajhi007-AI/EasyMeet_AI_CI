@@ -218,3 +218,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Recheck Profile B PostgreSQL outbox after exact-optional typing fix [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Revalidate outbox worker after least-privilege grant row-lock fix [phase6-only] [source-ref=handoff/deployment-portability]`
