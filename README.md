@@ -152,3 +152,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED: portable OIDC sliding session renewal and refresh-lease fencing at 9d9843982e2900a040bf1a6ab963b2a8929f4629 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: verify portable OIDC session refresh lease/fence behavior at 9d9843982e2900a040bf1a6ab963b2a8929f4629 [phase6-only] [source-ref=handoff/deployment-portability]`
