@@ -145,3 +145,7 @@ A green run validates only the exact source ref checked out by that run. Staging
 
 <!-- source-validation: oidc-browser-session-red 1798866890838 -->
 Exact-source validation request [phase6-only] [source-ref=handoff/deployment-portability]
+
+
+<!-- source-validation: oidc-browser-session-red-phase6 1798866915766 -->
+Exact-source validation request [phase6-only] [source-ref=handoff/deployment-portability]
