@@ -266,3 +266,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Verify provider OAuth connection/state atomicity contract on source head 8123bf415b18ee53d76eee04c2698d9eeafce34b [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Verify atomic provider OAuth connection/state commit on source head 57f2d3b7de7f69a08d002cdbab6a029d02f8690d [phase6-only] [source-ref=handoff/deployment-portability]`
