@@ -322,3 +322,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source recheck after correcting Profile B workspace provider-pairing expectation at fd69592ed59db44703e69d8ea64dc350ff805b73 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** 2027-01-02 — exact-head validation of current Profile B handoff source `1998619878566070f7ff896f458085f2b9307cea` [phase6-only] [source-ref=handoff/deployment-portability]
