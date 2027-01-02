@@ -275,3 +275,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Verify PostgreSQL worker delivery identity migration 015, repository and integration test on source head 5b36c4eca2dcd05f9cc8225e2f3dcce463742ae6 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: portable Profile B approved-MoM email worker composition tests at c420cda190427b87a9c30bfec3b7effcbc0ed2f7 [phase6-only] [source-ref=handoff/deployment-portability]`
