@@ -176,3 +176,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Repeat exact-source OIDC critical-header GREEN validation and conversation-suite count reconciliation at 963f668fc21d214d09ae25f9e2dbeb0c0476e4fa [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: native-provider Profile B meeting POST origin must be accepted at 46733692a1e6fea6435ab3891191f8d0d3917e36 [phase6-only] [source-ref=handoff/deployment-portability]`
