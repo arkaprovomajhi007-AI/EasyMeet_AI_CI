@@ -257,3 +257,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED: run PostgreSQL organiser OAuth persistence and OIDC HTTP boundary tests on source head 40870a1343fe0f42bb2de08b360a5c2a79b7a9a9 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Verify owner-bound provider token envelope fix and RED OIDC provider routes on source head f044176a75b72deb547cfc141da955f51c073be6 [phase6-only] [source-ref=handoff/deployment-portability]`
