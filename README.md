@@ -197,3 +197,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Profile B approved-MoM PostgreSQL aggregate implementation and migration 009; focused PostgreSQL + full server regression [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Revalidate Profile B PostgreSQL approved-MoM aggregate after TypeScript syntax correction [phase6-only] [source-ref=handoff/deployment-portability]`
