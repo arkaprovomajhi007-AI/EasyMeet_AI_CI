@@ -269,3 +269,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Verify atomic provider OAuth connection/state commit on source head 57f2d3b7de7f69a08d002cdbab6a029d02f8690d [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: verify PostgreSQL worker delivery-identity boundary on source head f4dff99a870681e87fa614de1594bea164675882 [phase6-only] [source-ref=handoff/deployment-portability]`
