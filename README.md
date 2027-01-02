@@ -278,3 +278,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — TDD RED: portable Profile B approved-MoM email worker composition tests at c420cda190427b87a9c30bfec3b7effcbc0ed2f7 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — Exact-head GREEN: verify tenant-scoped Profile B approved-MoM delivery worker, standalone process and Compose overlays at b09f82c3950b1d3a2565b3d80537f31a72a12d19 [phase6-only] [source-ref=handoff/deployment-portability]`
