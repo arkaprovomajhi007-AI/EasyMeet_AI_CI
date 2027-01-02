@@ -164,3 +164,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Provider contract test validation: Google issuer alias/client authentication and Keycloak realm/JWKS rotation at 529132a30cefffdfa2b2c7c841484b8ac0bc6a3f [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: reject unsupported critical JOSE headers in portable OIDC ID tokens at f0c8cc456b5fa4fe82fcf7501f9d4e61327a6fb4 [phase6-only] [source-ref=handoff/deployment-portability]`
