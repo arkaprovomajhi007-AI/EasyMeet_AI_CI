@@ -302,3 +302,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — TDD RED: run the new dual-profile workspace API auth transport test at source c1dda0b07eb8e828063a6b362b1bf794e671086e [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — TDD RED: verify JavaScript-compatible dual-profile workspace API transport test at 96b944036803617cbf3f2e5336253b8e05e3c96a [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — Exact-head GREEN: shared dual-profile workspace API auth transport at 9035e31f25c12263d59873ee9a145755ab03340e [phase6-only] [source-ref=handoff/deployment-portability]`
