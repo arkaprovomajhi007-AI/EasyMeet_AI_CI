@@ -148,6 +148,11 @@ jobs:
         working-directory: source
         run: bun test src/services/browserSessionPolicy.test.mjs
 
+      - name: Workspace API dual-profile authentication transport regressions
+        if: matrix.target == 'phase6'
+        working-directory: source
+        run: bun test src/services/workspaceApiIdentity.test.mjs
+
       - name: Provider transcript probe refresh policy regressions
         if: matrix.target == 'phase6'
         working-directory: source
