@@ -268,8 +268,10 @@ jobs:
           cat ../docs/FIRESTORE_PORTABILITY_INVENTORY.json
           printf "\\nFIRESTORE_PORTABILITY_INVENTORY_END\\n"
 
-      - name: Server unit and Firestore emulator tests
+      - name: Server unit, Firestore emulator and portable PostgreSQL tests
         working-directory: source/server
+        env:
+          PORTABLE_DATABASE_URL: postgresql://postgres:easymeet-ci-password@127.0.0.1:5432/easymeet_portable_ci
         run: firebase emulators:exec --only firestore --project demo-easymeet-firestore-rules --config ../firebase.emulator.json "npm test"
 
       - name: Server type-check
