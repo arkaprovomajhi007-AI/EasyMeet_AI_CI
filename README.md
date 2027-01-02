@@ -254,3 +254,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-head verification for Profile B approved-MoM concurrent share/revoke races and synthetic-source HTTP mapping [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: run PostgreSQL organiser OAuth persistence and OIDC HTTP boundary tests on source head 40870a1343fe0f42bb2de08b360a5c2a79b7a9a9 [phase6-only] [source-ref=handoff/deployment-portability]`
