@@ -316,3 +316,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source full Profile B workspace-bootstrap validation: OIDC membership projection, workspace:use denial, selected-tenant profile query and route registration at 07f8359061286ab3d119fbf7c68a1154b7cd1c47 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source validation including Profile B workspace repository tenant-context/provider-mapping tests at 0dd1da688d1bfae55eb02873b0f9f98c951b481e [phase6-only] [source-ref=handoff/deployment-portability]`
