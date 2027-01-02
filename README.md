@@ -310,3 +310,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source type-check for shared workspace components using profile-neutral WorkspaceAuthUser, at 6df9854c341181a2d61236220d404fb6ccfda862 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Revalidate profile-neutral workspace identity migration and Firebase-only account-link boundary at 79ea3f2da5dcc18af7cbd4418e61d14a6174ebaa [phase6-only] [source-ref=handoff/deployment-portability]`
