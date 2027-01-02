@@ -263,3 +263,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Validate Profile B tenant-scoped Google/Microsoft OAuth persistence, OIDC routes and API composition on source head 145e7dd71384f7c69c9ad8c23942f12b9359eed8 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Verify provider OAuth connection/state atomicity contract on source head 8123bf415b18ee53d76eee04c2698d9eeafce34b [phase6-only] [source-ref=handoff/deployment-portability]`
