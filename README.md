@@ -224,3 +224,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-head validation of generic-worker isolation and MoM source revalidation tests [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Verify migration 010 SQL quoting and latest approved-MoM outbox worker isolation [phase6-only] [source-ref=handoff/deployment-portability]`
