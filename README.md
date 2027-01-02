@@ -158,3 +158,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — GREEN validation: fenced OIDC sliding sessions, schema migration 008, DB-clock refresh window at 1923a739ceaf33b2c9c5e1d969047eb11e495161 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — GREEN rerun: fix final OIDC session fixture type and validate exact source d2c908c5549ab731cc045ddc1bdad6bd4016eb89 [phase6-only] [source-ref=handoff/deployment-portability]`
