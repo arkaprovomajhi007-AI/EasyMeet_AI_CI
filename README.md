@@ -188,3 +188,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source GREEN: shared provider-aware CSRF origin validator for Profile B meetings, source bf88814d61b18d18605421192ac751a004161d79 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — TDD RED: PostgreSQL approved-MoM aggregate contract tests at c831bee181fb990a227ff2b168352534ed980e77 [phase6-only] [source-ref=handoff/deployment-portability]`
