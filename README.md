@@ -170,3 +170,6 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 
 
 **CI trigger marker:** `2027-01-02 — Exact-source TDD RED for critical JOSE header rejection at f0c8cc456b5fa4fe82fcf7501f9d4e61327a6fb4 [phase6-only] [source-ref=handoff/deployment-portability]`
+
+
+**CI trigger marker:** `2027-01-02 — Exact-source GREEN: reject unsupported critical JOSE headers in portable OIDC at 963f668fc21d214d09ae25f9e2dbeb0c0476e4fa [phase6-only] [source-ref=handoff/deployment-portability]`
