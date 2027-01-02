@@ -296,3 +296,5 @@ Exact-source validation request [phase6-only] [source-ref=handoff/deployment-por
 **CI trigger marker:** `2027-01-02 — Exact-head GREEN: verify durable PostgreSQL worker heartbeats and idle-cycle health recovery at e13036ed7e1d81470029fd19fd415433e427c2ac [phase6-only] [source-ref=handoff/deployment-portability]`
 
 **CI trigger marker:** `2027-01-02 — Exact-head GREEN: verify 1,630 server tests, heartbeat TypeScript narrowing and portable deployment at 47d104e9aa300656b569b242c79677d1c8e0a7fd [phase6-only] [source-ref=handoff/deployment-portability]`
+
+**CI trigger marker:** `2027-01-02 — TDD RED: dual-profile workspace API auth transport tests at c1dda0b07eb8e828063a6b362b1bf794e671086e [phase6-only] [source-ref=handoff/deployment-portability]`
